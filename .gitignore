@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large local datasets and generated outputs (use GitHub Releases for frozen archives)
+data/
+TransportationNetworks/
+TransportationNetworks.zip
+outputs/
+code/outputs/
+*.npz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

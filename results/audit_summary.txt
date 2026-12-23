@@ -1,0 +1,12 @@
+=== PathRisk Submission Ledger & Audit Summary ===
+Total authoritative ledger rows: 631
+Unified 150 cohort: open=46, closed=104 (expected 46/104)
+D1 sensor records (46x4=184): closed_full_simple=58 (expected 58), open=126 (expected 126)
+D2 Stage 10.4.1 actual BPR noise: open=81/81, max_actual_gap_upper=9.179e-05 (<=1e-4)
+D3 near-equilibrium (32 rows): open=29, closed=3 (expected 29/3)
+Baselines (60 tasks/method): pathrisk=60/60, cg=54/60 (max_diff=4.55e-14 pp), explicit=45/60 (max_diff=1.45e-14 pp), disagreements=0
+Ledger bound consistency violations (lower > upper + 1e-9): 0
+
+Stage 10.5 summary.json: {"version": "10.5", "planned_jobs": 25, "completed_jobs": 25, "planned_historical_records": 58, "job_statuses": {"certified_closed_full_simple": 25}, "record_statuses": {"certified_closed_full_simple": 58}, "complete": true, "scope": "frozen D1 historical closures only; 58 rows are not independent; no open inference from unresolved"}
+Stage 10.3.1 A01 counterexample exact_wardrop=True, width_pp=50, windows_1_to_5=55
+Stage 10.3.1 rebuilt Winnipeg gap=5.867127e-06, routes=309811

@@ -1,0 +1,735 @@
+{
+  "selection": "Within each city and historical Stage9B2 classification, shortest and longest min_hop_tight; ties lexicographic pair_id; if identical use next shortest. Frozen before Stage10. Not a prevalence sample.",
+  "targets": [
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s004",
+      "stratum": "eq_hop_1_2",
+      "a": 22,
+      "b": 47,
+      "min_hop_tight": 1,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.21612915737632946
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s017",
+      "stratum": "eq_hop_3_5",
+      "a": 4,
+      "b": 54,
+      "min_hop_tight": 5,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.13355958846351726
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s000",
+      "stratum": "eq_hop_1_2",
+      "a": 10,
+      "b": 33,
+      "min_hop_tight": 1,
+      "control": "closed",
+      "s9b2_width_upper_pp": 1.1002357333431591e-08
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s014",
+      "stratum": "eq_hop_3_5",
+      "a": 1,
+      "b": 29,
+      "min_hop_tight": 4,
+      "control": "closed",
+      "s9b2_width_upper_pp": 1.1002357333431591e-08
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s007",
+      "stratum": "eq_hop_1_2",
+      "a": 156,
+      "b": 200,
+      "min_hop_tight": 1,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.00022236780858024658
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s010",
+      "stratum": "eq_hop_3_5",
+      "a": 111,
+      "b": 128,
+      "min_hop_tight": 4,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.265431559552453
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s000",
+      "stratum": "eq_hop_1_2",
+      "a": 131,
+      "b": 137,
+      "min_hop_tight": 1,
+      "control": "closed",
+      "s9b2_width_upper_pp": 0.0
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s022",
+      "stratum": "eq_hop_6_plus",
+      "a": 7,
+      "b": 208,
+      "min_hop_tight": 10,
+      "control": "closed",
+      "s9b2_width_upper_pp": 0.0
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s028",
+      "stratum": "eq_hop_6_plus",
+      "a": 194,
+      "b": 206,
+      "min_hop_tight": 8,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.03361624245556286
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s026",
+      "stratum": "eq_hop_6_plus",
+      "a": 283,
+      "b": 562,
+      "min_hop_tight": 20,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.14280412774068285
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s000",
+      "stratum": "eq_hop_1_2",
+      "a": 115,
+      "b": 219,
+      "min_hop_tight": 1,
+      "control": "closed",
+      "s9b2_width_upper_pp": 0.0
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s022",
+      "stratum": "eq_hop_6_plus",
+      "a": 138,
+      "b": 237,
+      "min_hop_tight": 25,
+      "control": "closed",
+      "s9b2_width_upper_pp": 5.144669388734449e-08
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "stratum": "eq_hop_1_2",
+      "a": 2455,
+      "b": 2570,
+      "min_hop_tight": 1,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.42859368033703493
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s027",
+      "stratum": "eq_hop_6_plus",
+      "a": 957,
+      "b": 2461,
+      "min_hop_tight": 19,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.17908143573909688
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s006",
+      "stratum": "eq_hop_1_2",
+      "a": 2458,
+      "b": 2462,
+      "min_hop_tight": 1,
+      "control": "closed",
+      "s9b2_width_upper_pp": 1.8769352038198632e-06
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s029",
+      "stratum": "eq_hop_6_plus",
+      "a": 2120,
+      "b": 2352,
+      "min_hop_tight": 40,
+      "control": "closed",
+      "s9b2_width_upper_pp": 1.876935203819863e-07
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "stratum": "eq_hop_1_2",
+      "a": 2007,
+      "b": 2029,
+      "min_hop_tight": 1,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.20499166241549813
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s025",
+      "stratum": "eq_hop_6_plus",
+      "a": 1643,
+      "b": 1782,
+      "min_hop_tight": 22,
+      "control": "open",
+      "s9b2_width_upper_pp": 0.27758025697484806
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s000",
+      "stratum": "eq_hop_1_2",
+      "a": 1929,
+      "b": 2002,
+      "min_hop_tight": 1,
+      "control": "closed",
+      "s9b2_width_upper_pp": 2.287007235488822e-06
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s026",
+      "stratum": "eq_hop_6_plus",
+      "a": 1514,
+      "b": 1974,
+      "min_hop_tight": 28,
+      "control": "closed",
+      "s9b2_width_upper_pp": 1.2578539795188518e-06
+    }
+  ],
+  "point_targets": [
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s001",
+      "a": 14,
+      "b": 27,
+      "control": "open",
+      "stage9d_lo_pp": 0.05546311702717812,
+      "stage9d_hi_pp": 0.08319467554076539
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s004",
+      "a": 22,
+      "b": 47,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.21612915737631502
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s005",
+      "a": 14,
+      "b": 16,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.7491761293159999
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s006",
+      "a": 18,
+      "b": 59,
+      "control": "open",
+      "stage9d_lo_pp": 0.3882418191902353,
+      "stage9d_hi_pp": 0.49916805324459373
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s008",
+      "a": 10,
+      "b": 16,
+      "control": "open",
+      "stage9d_lo_pp": 0.2632239816552384,
+      "stage9d_hi_pp": 0.6659814537752271
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s009",
+      "a": 38,
+      "b": 59,
+      "control": "open",
+      "stage9d_lo_pp": 0.28323848031593213,
+      "stage9d_hi_pp": 0.28860166476583937
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s010",
+      "a": 13,
+      "b": 38,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.02773155851358865
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s011",
+      "a": 11,
+      "b": 54,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.13355958846352792
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s012",
+      "a": 0,
+      "b": 17,
+      "control": "open",
+      "stage9d_lo_pp": 0.11092623405435384,
+      "stage9d_hi_pp": 0.29994893954505547
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s015",
+      "a": 6,
+      "b": 25,
+      "control": "open",
+      "stage9d_lo_pp": 0.2037477388077118,
+      "stage9d_hi_pp": 0.4032318328527428
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s017",
+      "a": 4,
+      "b": 54,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.13355958846353
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s019",
+      "a": 11,
+      "b": 73,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.02773155851358917
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s025",
+      "a": 1,
+      "b": 27,
+      "control": "open",
+      "stage9d_lo_pp": 0.22185246810870768,
+      "stage9d_hi_pp": 0.24958402662229046
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s026",
+      "a": 7,
+      "b": 47,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.2161291573763417
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s027",
+      "a": 12,
+      "b": 27,
+      "control": "open",
+      "stage9d_lo_pp": 0.8042151968940681,
+      "stage9d_hi_pp": 1.0868939664798445
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s028",
+      "a": 0,
+      "b": 19,
+      "control": "open",
+      "stage9d_lo_pp": 0.24958402662229393,
+      "stage9d_hi_pp": 0.6312461238092694
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s029",
+      "a": 7,
+      "b": 36,
+      "control": "open",
+      "stage9d_lo_pp": 0.5682711253047024,
+      "stage9d_hi_pp": 1.226378151737054
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s003",
+      "a": 88,
+      "b": 134,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 1.243994811612616
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s004",
+      "a": 126,
+      "b": 142,
+      "control": "open",
+      "stage9d_lo_pp": 1.4315039735477422,
+      "stage9d_hi_pp": 2.232788374057398
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s007",
+      "a": 156,
+      "b": 200,
+      "control": "open",
+      "stage9d_lo_pp": 0.16251900253630885,
+      "stage9d_hi_pp": 0.16274137034489455
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s009",
+      "a": 128,
+      "b": 223,
+      "control": "open",
+      "stage9d_lo_pp": 0.028957321710888665,
+      "stage9d_hi_pp": 0.08928406246135337
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s010",
+      "a": 111,
+      "b": 128,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.2654315595524572
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s013",
+      "a": 76,
+      "b": 128,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.3261734940346728
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s025",
+      "a": 259,
+      "b": 878,
+      "control": "open",
+      "stage9d_lo_pp": 0.21480374891470239,
+      "stage9d_hi_pp": 0.271803030711364
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s026",
+      "a": 283,
+      "b": 562,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.1428041277406816
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s028",
+      "a": 194,
+      "b": 206,
+      "control": "open",
+      "stage9d_lo_pp": 5.5612633210808715,
+      "stage9d_hi_pp": 5.594879563536433
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "a": 2455,
+      "b": 2570,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.4285936712404897
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s010",
+      "a": 2345,
+      "b": 2570,
+      "control": "open",
+      "stage9d_lo_pp": 0.5508652974433405,
+      "stage9d_hi_pp": 0.9028375842301161
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s011",
+      "a": 1613,
+      "b": 1636,
+      "control": "open",
+      "stage9d_lo_pp": 0.8228483211115392,
+      "stage9d_hi_pp": 0.9880355075260547
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s012",
+      "a": 1393,
+      "b": 2445,
+      "control": "open",
+      "stage9d_lo_pp": 0.19452530840237212,
+      "stage9d_hi_pp": 0.22231380705154047
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s019",
+      "a": 897,
+      "b": 2534,
+      "control": "open",
+      "stage9d_lo_pp": 2.259321253395933,
+      "stage9d_hi_pp": 2.4910614308730366
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s020",
+      "a": 573,
+      "b": 1436,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.013894249324584957
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s021",
+      "a": 535,
+      "b": 626,
+      "control": "open",
+      "stage9d_lo_pp": 0.1891547191495544,
+      "stage9d_hi_pp": 0.24164410548687965
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s023",
+      "a": 2100,
+      "b": 2732,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.1502595488305522
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s024",
+      "a": 2043,
+      "b": 2076,
+      "control": "open",
+      "stage9d_lo_pp": 0.20646714051773493,
+      "stage9d_hi_pp": 0.5202624469316856
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s026",
+      "a": 2401,
+      "b": 2464,
+      "control": "open",
+      "stage9d_lo_pp": 0.6330249622889799,
+      "stage9d_hi_pp": 0.6515506280550822
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s027",
+      "a": 957,
+      "b": 2461,
+      "control": "open",
+      "stage9d_lo_pp": 0.23465843303743722,
+      "stage9d_hi_pp": 0.41373986877653085
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s028",
+      "a": 1197,
+      "b": 1983,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.32728676186800804
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s005",
+      "a": 991,
+      "b": 1071,
+      "control": "open",
+      "stage9d_lo_pp": 0.9382375562379335,
+      "stage9d_hi_pp": 0.941533849196354
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "a": 2007,
+      "b": 2029,
+      "control": "open",
+      "stage9d_lo_pp": 0.9371476806413255,
+      "stage9d_hi_pp": 1.142139343055306
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s018",
+      "a": 429,
+      "b": 2388,
+      "control": "open",
+      "stage9d_lo_pp": 0.6180267019356336,
+      "stage9d_hi_pp": 0.6194817645830419
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s024",
+      "a": 1155,
+      "b": 1727,
+      "control": "open",
+      "stage9d_lo_pp": 0.1395712964955752,
+      "stage9d_hi_pp": 0.5164657123261763
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s025",
+      "a": 1643,
+      "b": 1782,
+      "control": "open",
+      "stage9d_lo_pp": 0.0,
+      "stage9d_hi_pp": 0.27758025697132377
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s027",
+      "a": 1155,
+      "b": 1545,
+      "control": "open",
+      "stage9d_lo_pp": 0.1395712964955752,
+      "stage9d_hi_pp": 0.5164657123261763
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s028",
+      "a": 1591,
+      "b": 1824,
+      "control": "open",
+      "stage9d_lo_pp": 0.11613467069027818,
+      "stage9d_hi_pp": 0.3174872177624996
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s029",
+      "a": 984,
+      "b": 1357,
+      "control": "open",
+      "stage9d_lo_pp": 0.31479986028240625,
+      "stage9d_hi_pp": 0.5478774652393039
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s000",
+      "a": 10,
+      "b": 33,
+      "control": "closed"
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s014",
+      "a": 1,
+      "b": 29,
+      "control": "closed"
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s000",
+      "a": 131,
+      "b": 137,
+      "control": "closed"
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s022",
+      "a": 7,
+      "b": 208,
+      "control": "closed"
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s000",
+      "a": 115,
+      "b": 219,
+      "control": "closed"
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s022",
+      "a": 138,
+      "b": 237,
+      "control": "closed"
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s006",
+      "a": 2458,
+      "b": 2462,
+      "control": "closed"
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s029",
+      "a": 2120,
+      "b": 2352,
+      "control": "closed"
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s000",
+      "a": 1929,
+      "b": 2002,
+      "control": "closed"
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s026",
+      "a": 1514,
+      "b": 1974,
+      "control": "closed"
+    }
+  ],
+  "snapshot_sha256": {
+    "SiouxFalls": {
+      "snapshot.npz": "af6e2a2dab0574064f335963ca902b7479c16802457b41c3efeb5c390dd947de",
+      "ref_paths.json": "b31efc86262972f6824b0a6f0758abaf00b9b67db47251e550b7d0b567bc07dd",
+      "meta.json": "484d1098ce374c8baea38482f8431125ef40fcc04c32fbcd72fef1e51ad64308"
+    },
+    "Eastern-Massachusetts": {
+      "snapshot.npz": "31e7505a74b5f4bd154f2d3353ee747024210b3f94a66ecdfaf1df51f160f42b",
+      "ref_paths.json": "6cb540a922190ff78e69790b21e81b982d4cc47f7b819b0224f55935bfac44e1",
+      "meta.json": "2811b0990b13429b4038d8e4c9d28b8423182c25f0c4d4d7111def0ec413ab0e"
+    },
+    "Anaheim": {
+      "snapshot.npz": "c35eb7efa3a1fb9ed14bea6406f8f0eb791697fe7f3a36425fa2f781d25be757",
+      "ref_paths.json": "7580e763e0e2702dbce7a6c090c9f200480359c2160b66a539a9c6676178b138",
+      "meta.json": "9aea20b0c66a92f118b08a539d0be07060fb01a61dd898d7b1e6b9a7cfc09e10"
+    },
+    "Winnipeg": {
+      "snapshot.npz": "bd84e34160eaaadbc3570072f2784ab79e3f75519f593160b2bb204242e1c1a0",
+      "ref_paths.json": "e42be2993c79df348ab03106dc87bf65e61e635367cf71a0a09c3d3b75e1dce2",
+      "meta.json": "63d38e1921b76fecf9cd359d649c70b1359865526ffa966251bfd4ff70cff675"
+    },
+    "Barcelona": {
+      "snapshot.npz": "133feae18061c1bd42f8adeaad3a99b24ed47c4da841614332500a85269bc190",
+      "ref_paths.json": "fea7f468b5d7cf15abe7fb830f95df4d6bc081fc99637d52efc7d8fea23d6082",
+      "meta.json": "035250e7a0127a0af36b1d691d2d675856b9c8e2086908822cbc7b48edbff4d4"
+    }
+  },
+  "source_sha256": {
+    "dual_bundle.py": "06783c3b91353ba11c4c1021b6bd9a7766d6dbda0f49ef8c29ec55e37c6c5c08",
+    "implicit_dag.py": "c32a8af995bc5869af805fcbf9f8685eea273bdb91d2fd9130ad5ed409181822",
+    "model.py": "76fb0411282c8446fe927e86484c13892cffef3a2208721b360490a4ff22ea8e",
+    "od_certificate.py": "828eb32351e3aced96c5159f37c99d002627bfb95438993fc90f36f74472f1f8",
+    "precision.py": "9de52ab20aab568df77689284af1dae75b4bfc89905dab0a0c553b4fb5c8d777",
+    "primal_witness.py": "c27785e2614c8ddc5ab4f6b2e3ba03da5ecdc84e3d585d7c22a727410667c8df",
+    "risk_lp.py": "f2cdd99e8e02192a468c0adaf87800dfe1b9f759ac8db966523aa671b3e39c78",
+    "run_stage9c.py": "e33d6a78ef45ef15f6ecd247b546e6823d8f273efd5e04f440d1c7a49eb5ea5c",
+    "run_stage9d.py": "0d6196baa4f42cf1838649a3ccef7deef15e8fadf991a53150c9fff3eb7ff0ee",
+    "smooth_dual.py": "5e0bdd5e5641ab2193bad18dfd2b2b3cea00bfad4f19d6609de9939b7a8ca2c9",
+    "stage8_core.py": "f71bef15b97278c3e00cecf8f3c57dc0bc45a0d4548e680c6036ee25e1f2f0c4",
+    "stage9b2_core.py": "ad540ecb52bb45e6e2a557a73825384be0e3ce35d5e95dbd344dc744376bae94",
+    "stage9c_core.py": "43a272005567218775b121bf4aa2932d793c5432bc689e1b226ed0528d0e9b09",
+    "stage9d_core.py": "ad2cd130858344f8f4bfecbff22043cd85039b9f16041836a178c00b841e73a1",
+    "traffic_core.py": "78baa4b5b2dc49f0df5db7656b983327f4fbb59699d549b40d98f1e7af536ab4"
+  }
+}

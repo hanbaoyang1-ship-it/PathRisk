@@ -1,0 +1,236 @@
+[
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h001",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 12,
+    "b": 29,
+    "stage8_od_lp_width_pp": 0.3050471436494718
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h002",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 5,
+    "b": 19,
+    "stage8_od_lp_width_pp": 0.3816620971866987
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h003",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 41,
+    "b": 56,
+    "stage8_od_lp_width_pp": 0.4437049362174081
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h004",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 1,
+    "b": 18,
+    "stage8_od_lp_width_pp": 0.2548751935796189
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h005",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 34,
+    "b": 72,
+    "stage8_od_lp_width_pp": 0.1386577925679422
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h009",
+    "role": "open_ambiguous",
+    "cohort": "dag_only_cotrav",
+    "a": 28,
+    "b": 34,
+    "stage8_od_lp_width_pp": 0.1941209095951188
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h011",
+    "role": "open_ambiguous",
+    "cohort": "dag_only_cotrav",
+    "a": 8,
+    "b": 54,
+    "stage8_od_lp_width_pp": 0.133559588463257
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h000",
+    "role": "closed_control",
+    "cohort": "active_cotrav",
+    "a": 34,
+    "b": 73,
+    "stage8_od_lp_width_pp": 1.5543122344752194e-15
+  },
+  {
+    "network": "SiouxFalls",
+    "pair_id": "h006",
+    "role": "closed_control",
+    "cohort": "dag_only_cotrav",
+    "a": 36,
+    "b": 59,
+    "stage8_od_lp_width_pp": 0.0
+  },
+  {
+    "network": "Eastern-Massachusetts",
+    "pair_id": "h003",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 103,
+    "b": 128,
+    "stage8_od_lp_width_pp": 0.2654315595524523
+  },
+  {
+    "network": "Eastern-Massachusetts",
+    "pair_id": "h000",
+    "role": "closed_control",
+    "cohort": "active_cotrav",
+    "a": 181,
+    "b": 225,
+    "stage8_od_lp_width_pp": 8.326672684688674e-16
+  },
+  {
+    "network": "Eastern-Massachusetts",
+    "pair_id": "h006",
+    "role": "closed_control",
+    "cohort": "dag_only_cotrav",
+    "a": 35,
+    "b": 159,
+    "stage8_od_lp_width_pp": 0.0
+  },
+  {
+    "network": "Anaheim",
+    "pair_id": "h001",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 135,
+    "b": 894,
+    "stage8_od_lp_width_pp": 0.1798687455086152
+  },
+  {
+    "network": "Anaheim",
+    "pair_id": "h007",
+    "role": "open_ambiguous",
+    "cohort": "dag_only_cotrav",
+    "a": 218,
+    "b": 698,
+    "stage8_od_lp_width_pp": 0.1306660146100921
+  },
+  {
+    "network": "Anaheim",
+    "pair_id": "h011",
+    "role": "open_ambiguous",
+    "cohort": "dag_only_cotrav",
+    "a": 669,
+    "b": 894,
+    "stage8_od_lp_width_pp": 0.1235978237609353
+  },
+  {
+    "network": "Anaheim",
+    "pair_id": "h000",
+    "role": "closed_control",
+    "cohort": "active_cotrav",
+    "a": 159,
+    "b": 175,
+    "stage8_od_lp_width_pp": 2.1094237467877974e-15
+  },
+  {
+    "network": "Anaheim",
+    "pair_id": "h006",
+    "role": "closed_control",
+    "cohort": "dag_only_cotrav",
+    "a": 496,
+    "b": 630,
+    "stage8_od_lp_width_pp": 0.0
+  },
+  {
+    "network": "Winnipeg",
+    "pair_id": "h001",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 2355,
+    "b": 2638,
+    "stage8_od_lp_width_pp": 0.42859367123905
+  },
+  {
+    "network": "Winnipeg",
+    "pair_id": "h004",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 1367,
+    "b": 1897,
+    "stage8_od_lp_width_pp": 0.0092628328830562
+  },
+  {
+    "network": "Winnipeg",
+    "pair_id": "h005",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 1296,
+    "b": 2732,
+    "stage8_od_lp_width_pp": 0.0617522192203777
+  },
+  {
+    "network": "Winnipeg",
+    "pair_id": "h000",
+    "role": "closed_control",
+    "cohort": "active_cotrav",
+    "a": 525,
+    "b": 819,
+    "stage8_od_lp_width_pp": 0.0
+  },
+  {
+    "network": "Winnipeg",
+    "pair_id": "h006",
+    "role": "closed_control",
+    "cohort": "dag_only_cotrav",
+    "a": 807,
+    "b": 2817,
+    "stage8_od_lp_width_pp": 0.0
+  },
+  {
+    "network": "Barcelona",
+    "pair_id": "h000",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 357,
+    "b": 1904,
+    "stage8_od_lp_width_pp": 0.0443524987636615
+  },
+  {
+    "network": "Barcelona",
+    "pair_id": "h003",
+    "role": "open_ambiguous",
+    "cohort": "active_cotrav",
+    "a": 1618,
+    "b": 2329,
+    "stage8_od_lp_width_pp": 0.0394304597743975
+  },
+  {
+    "network": "Barcelona",
+    "pair_id": "h001",
+    "role": "closed_control",
+    "cohort": "active_cotrav",
+    "a": 1003,
+    "b": 1717,
+    "stage8_od_lp_width_pp": 4.521411023361566e-12
+  },
+  {
+    "network": "Barcelona",
+    "pair_id": "h006",
+    "role": "closed_control",
+    "cohort": "dag_only_cotrav",
+    "a": 793,
+    "b": 1499,
+    "stage8_od_lp_width_pp": 2.009789001888862e-12
+  }
+]

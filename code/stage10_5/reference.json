@@ -1,0 +1,563 @@
+{
+  "version": "10.5",
+  "source_sha256": {
+    "dual_bundle.py": "06783c3b91353ba11c4c1021b6bd9a7766d6dbda0f49ef8c29ec55e37c6c5c08",
+    "implicit_dag.py": "c32a8af995bc5869af805fcbf9f8685eea273bdb91d2fd9130ad5ed409181822",
+    "model.py": "76fb0411282c8446fe927e86484c13892cffef3a2208721b360490a4ff22ea8e",
+    "od_certificate.py": "828eb32351e3aced96c5159f37c99d002627bfb95438993fc90f36f74472f1f8",
+    "precision.py": "9de52ab20aab568df77689284af1dae75b4bfc89905dab0a0c553b4fb5c8d777",
+    "primal_witness.py": "c27785e2614c8ddc5ab4f6b2e3ba03da5ecdc84e3d585d7c22a727410667c8df",
+    "risk_lp.py": "f2cdd99e8e02192a468c0adaf87800dfe1b9f759ac8db966523aa671b3e39c78",
+    "run_stage9c.py": "e33d6a78ef45ef15f6ecd247b546e6823d8f273efd5e04f440d1c7a49eb5ea5c",
+    "run_stage9d.py": "0d6196baa4f42cf1838649a3ccef7deef15e8fadf991a53150c9fff3eb7ff0ee",
+    "smooth_dual.py": "5e0bdd5e5641ab2193bad18dfd2b2b3cea00bfad4f19d6609de9939b7a8ca2c9",
+    "stage8_core.py": "f71bef15b97278c3e00cecf8f3c57dc0bc45a0d4548e680c6036ee25e1f2f0c4",
+    "stage9b2_core.py": "ad540ecb52bb45e6e2a557a73825384be0e3ce35d5e95dbd344dc744376bae94",
+    "stage9c_core.py": "43a272005567218775b121bf4aa2932d793c5432bc689e1b226ed0528d0e9b09",
+    "stage9d_core.py": "ad2cd130858344f8f4bfecbff22043cd85039b9f16041836a178c00b841e73a1",
+    "traffic_core.py": "78baa4b5b2dc49f0df5db7656b983327f4fbb59699d549b40d98f1e7af536ab4"
+  },
+  "stage9d_inputs": {
+    "stage9d_targets.json": "76b96a1d03f0786ffa90db01223a9b7c5da9fc184a321150e6c3d529c6e2070d",
+    "Anaheim/Anaheim_net.tntp": "de3b8bb4c3b161a0c001bb6b89d33b772d5e0b841d86202246944123a7e1db49",
+    "Anaheim/Anaheim_trips.tntp": "5f79c9835aea8cd106dd42a0ae78611e0f411490b7e1607ca32696abc7d7fd4a",
+    "Anaheim/Anaheim_flow.tntp": "cb288469aa56f55909985d15abd7e7611e2b030e6aa19369060c6e885d769711",
+    "Barcelona/Barcelona_net.tntp": "3847a877842bb473f8b131bf7317b74d107f162cf6d95f8b45aea476386106ca",
+    "Barcelona/Barcelona_trips.tntp": "08d1e9f32eb451aa1affc578f6d6af00415ea6889b013746fd57b679705b86d9",
+    "Barcelona/Barcelona_flow.tntp": "4609a83cdb00a4596a66e1513d2da1492229e7fd4e7e9cb27c422bc40c8fd201",
+    "Eastern-Massachusetts/EMA_net.tntp": "4fe16f405c89a9e34169727743caf5ed1fe8e0fad1ba2d69e4766bb9897cc391",
+    "Eastern-Massachusetts/EMA_trips.tntp": "b36f2a918f8e634fed98ecdfd9e26ee98acc3c885bd0e2e9af209357474b7cda",
+    "SiouxFalls/SiouxFalls_net.tntp": "8b3d33f4dc04319f35009157f8eb76f0d04c69e12a519a3cbd574e01dac75c68",
+    "SiouxFalls/SiouxFalls_trips.tntp": "a197d3356d75c6b6576131542a33b08b6dee23358e07092a0239db231a6ea655",
+    "SiouxFalls/SiouxFalls_flow.tntp": "775bfc85aed947ceb0c3ef84eb3cd16bed9b8b08ea269c9bf1c043e62927f90d",
+    "Winnipeg/Winnipeg_net.tntp": "cff057452547a7576cdfdf8cf6d2fe425db1bea6dda43c922e863d3c935be038",
+    "Winnipeg/Winnipeg_trips.tntp": "8d5ef44a8f40ad45526921ca24250b11ac2f6431da67a5e73b7ca151202c9890",
+    "Winnipeg/Winnipeg_flow.tntp": "a26d94e9377758d4b01388e87cedb8ab13e614498b5c48e3a2e4bb8273993701"
+  },
+  "stage9d_manifest_sha256": "f0ee6cd65dfcdfa972a22fb28225b00e2c387b02e8f7bf2b9a5edb6ca615f49d",
+  "snapshot_sha256": {
+    "SiouxFalls": {
+      "snapshot.npz": "af6e2a2dab0574064f335963ca902b7479c16802457b41c3efeb5c390dd947de",
+      "ref_paths.json": "b31efc86262972f6824b0a6f0758abaf00b9b67db47251e550b7d0b567bc07dd",
+      "meta.json": "484d1098ce374c8baea38482f8431125ef40fcc04c32fbcd72fef1e51ad64308"
+    },
+    "Eastern-Massachusetts": {
+      "snapshot.npz": "31e7505a74b5f4bd154f2d3353ee747024210b3f94a66ecdfaf1df51f160f42b",
+      "ref_paths.json": "6cb540a922190ff78e69790b21e81b982d4cc47f7b819b0224f55935bfac44e1",
+      "meta.json": "2811b0990b13429b4038d8e4c9d28b8423182c25f0c4d4d7111def0ec413ab0e"
+    },
+    "Anaheim": {
+      "snapshot.npz": "c35eb7efa3a1fb9ed14bea6406f8f0eb791697fe7f3a36425fa2f781d25be757",
+      "ref_paths.json": "7580e763e0e2702dbce7a6c090c9f200480359c2160b66a539a9c6676178b138",
+      "meta.json": "9aea20b0c66a92f118b08a539d0be07060fb01a61dd898d7b1e6b9a7cfc09e10"
+    },
+    "Winnipeg": {
+      "snapshot.npz": "bd84e34160eaaadbc3570072f2784ab79e3f75519f593160b2bb204242e1c1a0",
+      "ref_paths.json": "e42be2993c79df348ab03106dc87bf65e61e635367cf71a0a09c3d3b75e1dce2",
+      "meta.json": "63d38e1921b76fecf9cd359d649c70b1359865526ffa966251bfd4ff70cff675"
+    },
+    "Barcelona": {
+      "snapshot.npz": "133feae18061c1bd42f8adeaad3a99b24ed47c4da841614332500a85269bc190",
+      "ref_paths.json": "fea7f468b5d7cf15abe7fb830f95df4d6bc081fc99637d52efc7d8fea23d6082",
+      "meta.json": "035250e7a0127a0af36b1d691d2d675856b9c8e2086908822cbc7b48edbff4d4"
+    }
+  },
+  "stage104_sha256": {
+    "geometry.py": "84dbbdeca8e839b0ec81e93d83990ce19c43565a9391f54e05b293e04d24a542",
+    "expanded.py": "dad40abcddb0756459cf2c528a73ef5377d944dce680e01c7220d334b0fac22f",
+    "noise_audit.py": "8d9ef54bfc593beab00b1dd2dd7c487c616f6198da9aabf2e4a62d0f2094481d",
+    "legacy_lower.py": "608a9bc05bd1f881be5ac5e0d84349d1ff71dd27e04cb80badeea4330853f259"
+  },
+  "d1_sha256": {
+    "task_d1_markov_privacy/Anaheim__s025/result.json": "98011089a8cbdd72b23eac956ca59afb58d0d84b21b59b4309e5a06ba6bf7dc8",
+    "task_d1_markov_privacy/Anaheim__s026/result.json": "8b16e46cdc62446ff46883f5afa9b206ea2c50b1950809daa5c38f0268e5b9f0",
+    "task_d1_markov_privacy/Anaheim__s028/result.json": "b1c8061f936daa89c5b49ea9ed6fcf3f210df3853f3942e28767c100be577a41",
+    "task_d1_markov_privacy/Barcelona__s005/result.json": "2a18cc8a845a0a967d48f247d7e265915a8befb284d6135adf2454a94dea1dbb",
+    "task_d1_markov_privacy/Barcelona__s006/result.json": "03568e232657eb39cc544fc4656654fa73864a33dc96165326d3952f1060d04b",
+    "task_d1_markov_privacy/Barcelona__s018/result.json": "12b3b82cedfe2b23a6f2ea3682c56038c2c113d5008c28cdc2799ad907852c27",
+    "task_d1_markov_privacy/Barcelona__s024/result.json": "d6c18b50a273084a34568908c3dff38f2aa8de86f5a55c4c2d80f6f2d8f3f6b0",
+    "task_d1_markov_privacy/Barcelona__s025/result.json": "377bc0bf2263bb6356c70fb49e97459dabc6edc38051a34f21aa632673481c08",
+    "task_d1_markov_privacy/Barcelona__s027/result.json": "5cfac015433904adbecc33a4f5da7984236dabe6d898af414636e1ab6ef80d8a",
+    "task_d1_markov_privacy/Barcelona__s028/result.json": "ebd663ac93f608b5dd4760c60fb5ab7683230fc3f5572e2453521d2e2af09e8f",
+    "task_d1_markov_privacy/Barcelona__s029/result.json": "caa5e14941534e8a220e9337225285acc1ca188b7afa87325ff79be61a27ac31",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s003/result.json": "2bc4b4a0f561ba0d4c64577fbde0142ac41159546481473f15a85a158adb1020",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s004/result.json": "b4d77ef3714b3a21ad0fd9cf0a01c07c92734715d2aa0949eec57e42d881a31e",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s007/result.json": "a00bf9ba74c3bbd37522b08485285f8e242452de7b45854dbc2d8ca4f3058a27",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s009/result.json": "4be33b39a056c5d7085061bcb69c615cb8a1bdfe9f0e57886379797bf8edc8fb",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s010/result.json": "355e87a90c98bcb92946985e3b22a1c43ef840c0432f3d24a2734e26e772b029",
+    "task_d1_markov_privacy/Eastern-Massachusetts__s013/result.json": "e29767ff69decc04fa5a2d98c005a403368ae7ad9da010d856c9fe5b525dc589",
+    "task_d1_markov_privacy/SiouxFalls__s001/result.json": "6539edd202d2cc1c898706f8cb82c3033b830f73c755702ac5989914f44a36ac",
+    "task_d1_markov_privacy/SiouxFalls__s004/result.json": "97e4e6faca5685c1ae65269527313d527e835d7b855180713e5b6453bbfad5f8",
+    "task_d1_markov_privacy/SiouxFalls__s005/result.json": "0dedc9cc4b2e608b35d794cd674d5a48df46db26a63118ba4e8e1b209aeaf563",
+    "task_d1_markov_privacy/SiouxFalls__s006/result.json": "d6b466e31c8359335685553dab719538334676ae268be94f6677b378a059a990",
+    "task_d1_markov_privacy/SiouxFalls__s008/result.json": "a5a7c5131f0ac29c8e22758086f13b82856e47fa8b24f6d59b63770c55c390ad",
+    "task_d1_markov_privacy/SiouxFalls__s009/result.json": "62247346729def32ea0da75382cfc7e4800b135ebec4d0a9789529adb237b908",
+    "task_d1_markov_privacy/SiouxFalls__s010/result.json": "e9712567878e6eee764a4b8712a0c961ddbb021d6a78097b6e06dac4a923be6f",
+    "task_d1_markov_privacy/SiouxFalls__s011/result.json": "4da45dab050a75dd48c28fc369959f91f6d09fe086cb176b8a359c7c40538032",
+    "task_d1_markov_privacy/SiouxFalls__s012/result.json": "ea6b76d9cd263ae88a82157becff08d349a22fc6809fa78927d4d61c771c6a65",
+    "task_d1_markov_privacy/SiouxFalls__s015/result.json": "25d96f89d994ad66d78cf83bb3094bca0c87f807134262579542c2bcd8697897",
+    "task_d1_markov_privacy/SiouxFalls__s017/result.json": "b225cab5bb83f75a903bb9ae21e33a405f7d80e203224f6f6521f2ebc2da13b2",
+    "task_d1_markov_privacy/SiouxFalls__s019/result.json": "0f9746552833ec687159f99cdffa75e7935c0524f9ae085e0ecb2ca538853463",
+    "task_d1_markov_privacy/SiouxFalls__s025/result.json": "9ec73d9b352eed05d5c554f4d0251c9d9dae5d96e373fc75c6008bf88bde7166",
+    "task_d1_markov_privacy/SiouxFalls__s026/result.json": "be4899c6d29526e561715dd73cbc9d2a7adf92129a863618b863eade0bfebe12",
+    "task_d1_markov_privacy/SiouxFalls__s027/result.json": "047d81e464723d832d588a0af9a7dac84d0b9ac2a311eeee16ee0c8afea5776e",
+    "task_d1_markov_privacy/SiouxFalls__s028/result.json": "778f1d64e8447cd4a64363daf8b3cae22a0b3a2d796913ccafa23cc13ed2f6f5",
+    "task_d1_markov_privacy/SiouxFalls__s029/result.json": "27ecd461e777141a254080dcfea221bfb2d9180fd1aad796540a9dec135fb594",
+    "task_d1_markov_privacy/Winnipeg__s007/result.json": "fe7ffda0da587859707e78ca9df272cd3f5465a8bd19857dfe9db58dfbece4fd",
+    "task_d1_markov_privacy/Winnipeg__s010/result.json": "4bc5d31a93b196e804398998cac42cae2846d4ac81d62b989e7729ae601aa882",
+    "task_d1_markov_privacy/Winnipeg__s011/result.json": "26305e4ab7f1454bedefce8e49e9f87e657a90c554563476cf32a7c43ade1278",
+    "task_d1_markov_privacy/Winnipeg__s012/result.json": "f33eaef2a6d8c410972bf24dd6addef1a51a0c89c08e9b22fb133e6093fea8a2",
+    "task_d1_markov_privacy/Winnipeg__s019/result.json": "490fb2f6a7fb3f3ad402cb785a2690bfa77a7157ca2ee7bf490f0123cae569c0",
+    "task_d1_markov_privacy/Winnipeg__s020/result.json": "aeaf7224e84220a75ad5144c9fb14566b25ea8fce2bdd8125f5cd8b6a9c5327a",
+    "task_d1_markov_privacy/Winnipeg__s021/result.json": "1827bf18d9b180d6666b16f402adb739d50c7111fb7c9c2d99af98b6e7b9bab2",
+    "task_d1_markov_privacy/Winnipeg__s023/result.json": "c71e1b628a36cac32edd1d031df888f2581a2f12b837436ba3755391f7371fae",
+    "task_d1_markov_privacy/Winnipeg__s024/result.json": "788beb3fe731cd6509fdbfeea95eef436f1829c5bb45b64430d1e21cb67913ff",
+    "task_d1_markov_privacy/Winnipeg__s026/result.json": "1eab8bc9da6978c7c4f3bc30b52717fc7856b90844253dd2a91a7895022542fb",
+    "task_d1_markov_privacy/Winnipeg__s027/result.json": "3e309c8ae627b9dd62921bc171a6803120b78ff63cf67a6c951e04b78a630e38",
+    "task_d1_markov_privacy/Winnipeg__s028/result.json": "f27f73cae3e4fcfe1b11dc346a14acb110fd4d37c3fc950fc99ace6cb783d16b"
+  },
+  "targets": [
+    {
+      "network": "Anaheim",
+      "pair_id": "s025",
+      "a": 259,
+      "b": 878,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Anaheim__s025/result.json",
+      "id": "Anaheim__s025__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "9",
+        "1124147560184750000000000"
+      ]
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s025",
+      "a": 259,
+      "b": 878,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Anaheim__s025/result.json",
+      "id": "Anaheim__s025__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "9",
+        "1124147560184750000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s005",
+      "a": 991,
+      "b": 1071,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s005/result.json",
+      "id": "Barcelona__s005__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "1",
+        "247872710853890000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s005",
+      "a": 991,
+      "b": 1071,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s005/result.json",
+      "id": "Barcelona__s005__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "247872710853890000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "a": 2007,
+      "b": 2029,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s006/result.json",
+      "id": "Barcelona__s006__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "3",
+        "991490843415560000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "a": 2007,
+      "b": 2029,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s006/result.json",
+      "id": "Barcelona__s006__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s024",
+      "a": 1155,
+      "b": 1727,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s024/result.json",
+      "id": "Barcelona__s024__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "123936355426945000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s027",
+      "a": 1155,
+      "b": 1545,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s027/result.json",
+      "id": "Barcelona__s027__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "595887860053313009090909",
+        "24787271085389000000000000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s028",
+      "a": 1591,
+      "b": 1824,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s028/result.json",
+      "id": "Barcelona__s028__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "13",
+        "1982981686831120000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s028",
+      "a": 1591,
+      "b": 1824,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s028/result.json",
+      "id": "Barcelona__s028__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "41166687661601011",
+        "1982981686831120000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s004",
+      "a": 126,
+      "b": 142,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s004/result.json",
+      "id": "Eastern-Massachusetts__s004__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "70412096966588000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s007",
+      "a": 156,
+      "b": 200,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s007/result.json",
+      "id": "Eastern-Massachusetts__s007__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "704120969665880000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s009",
+      "a": 128,
+      "b": 223,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s009/result.json",
+      "id": "Eastern-Massachusetts__s009__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10
+      ],
+      "old_upper": [
+        "3",
+        "704120969665880000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s001",
+      "a": 14,
+      "b": 27,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s001/result.json",
+      "id": "SiouxFalls__s001__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "483989127168000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s004",
+      "a": 22,
+      "b": 47,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s004/result.json",
+      "id": "SiouxFalls__s004__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "7",
+        "1548765206937600000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s006",
+      "a": 18,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s006/result.json",
+      "id": "SiouxFalls__s006__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s009",
+      "a": 38,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s009/result.json",
+      "id": "SiouxFalls__s009__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "31",
+        "3871913017344000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s009",
+      "a": 38,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s009/result.json",
+      "id": "SiouxFalls__s009__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s010",
+      "a": 13,
+      "b": 38,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s010/result.json",
+      "id": "SiouxFalls__s010__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s019",
+      "a": 11,
+      "b": 73,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s019/result.json",
+      "id": "SiouxFalls__s019__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s025",
+      "a": 1,
+      "b": 27,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s025/result.json",
+      "id": "SiouxFalls__s025__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "1935956508672000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s027",
+      "a": 12,
+      "b": 27,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s027/result.json",
+      "id": "SiouxFalls__s027__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "6985496800852837333333333",
+        "645318836224000000000000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "a": 2455,
+      "b": 2570,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Winnipeg__s007/result.json",
+      "id": "Winnipeg__s007__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "3",
+        "43469766656000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "a": 2455,
+      "b": 2570,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Winnipeg__s007/result.json",
+      "id": "Winnipeg__s007__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "9",
+        "695516266496000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s011",
+      "a": 1613,
+      "b": 1636,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/Winnipeg__s011/result.json",
+      "id": "Winnipeg__s011__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

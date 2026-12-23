@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PathRisk — Certifying Path-Level Co-Exposure Ambiguity</title>
+  <meta name="description" content="PathRisk: Scalable, solver-independent exact certification of path-level co-exposure ambiguity under aggregate and anonymous traffic observations." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-card: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --green: #047857;
+      --green-soft: #ecfdf5;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --code-bg: #0f172a;
+      --code-text: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Bilingual toggle rules */
+    body[data-lang="en"] .lang-zh { display: none !important; }
+    body[data-lang="zh"] .lang-en { display: none !important; }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0.8rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.08rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: inline-block;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--primary); }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--bg-subtle);
+      padding: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 0.25rem 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-radius: 999px;
+      transition: all 0.15s;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    section {
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+    .bg-subtle { background: var(--bg-subtle); }
+
+    /* Hero */
+    .hero {
+      padding: 3.75rem 0 3.25rem;
+      text-align: center;
+      background: radial-gradient(circle at top center, #eff6ff 0%, #ffffff 62%);
+      border-bottom: 1px solid var(--border);
+    }
+    .venue-badge {
+      display: inline-block;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+      border: 1px solid #bfdbfe;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+      line-height: 1.22;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      max-width: 880px;
+      margin: 0 auto 1rem;
+    }
+    .authors {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.2rem;
+    }
+    .affiliation {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      margin-bottom: 1.65rem;
+    }
+
+    /* Action Buttons */
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 2.5rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+    }
+    .btn:hover {
+      border-color: #94a3b8;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+    .btn-primary {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+    .btn-primary:hover { background: #1e293b; border-color: #1e293b; }
+    .btn-accent {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .btn-accent:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      text-align: left;
+      margin-bottom: 2.25rem;
+    }
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.15rem;
+      box-shadow: var(--shadow);
+    }
+    .kpi-value {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.3rem;
+    }
+    .kpi-label {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Figure Cards */
+    .figure-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+      box-shadow: var(--shadow);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .figure-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      cursor: zoom-in;
+      display: block;
+      margin: 0 auto;
+    }
+    .figure-caption {
+      margin-top: 0.85rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      text-align: left;
+      line-height: 1.55;
+      padding: 0 0.25rem;
+    }
+    .figure-caption strong { color: var(--text); }
+
+    /* Headings */
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.15rem;
+      color: var(--text);
+    }
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+      color: var(--text);
+    }
+    .section-lead {
+      color: var(--text-muted);
+      max-width: 820px;
+      margin-bottom: 1.65rem;
+      font-size: 0.96rem;
+    }
+
+    /* Abstract */
+    .abstract-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.55rem 1.75rem;
+      font-size: 0.96rem;
+      color: #1e293b;
+      text-align: justify;
+      box-shadow: var(--shadow);
+    }
+    .keywords {
+      margin-top: 1.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 0.22rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    /* Architecture Pipeline */
+    .pipeline {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.1rem;
+      margin-bottom: 1.25rem;
+    }
+    .stage-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      box-shadow: var(--shadow);
+    }
+    .stage-num {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-bottom: 0.7rem;
+    }
+    .stage-card p { font-size: 0.89rem; color: var(--text-muted); }
+
+    .status-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .status-pill {
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      border: 1px solid var(--border);
+    }
+    .status-closed { background: var(--green-soft); border-color: #a7f3d0; color: #065f46; }
+    .status-open { background: var(--amber-soft); border-color: #fde68a; color: #92400e; }
+    .status-lift { background: var(--primary-soft); border-color: #bfdbfe; color: #1e40af; }
+
+    /* Tabs & Tables */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+    .tab-btn {
+      padding: 0.55rem 1.05rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { border-color: #94a3b8; color: var(--text); }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.87rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      color: var(--text);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td { background: #f8fafc; font-weight: 700; }
+
+    .badge-ok {
+      display: inline-block;
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+    .badge-warn {
+      display: inline-block;
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+    .table-note {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+    }
+
+    /* Mini Metric Grid inside Effect Size Tab */
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.9rem;
+      margin-top: 1.25rem;
+    }
+    .mini-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+    .mini-val {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+    .mini-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Code / BibTeX */
+    .code-box {
+      position: relative;
+      background: var(--code-bg);
+      color: var(--code-text);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.45rem;
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    .code-box pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      white-space: pre;
+    }
+    .copy-btn {
+      position: absolute;
+      top: 0.8rem;
+      right: 0.8rem;
+      padding: 0.35rem 0.78rem;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .copy-btn:hover { background: #334155; }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 8px;
+      background: #ffffff;
+      padding: 0.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Footer */
+    footer {
+      padding: 2.2rem 0;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 860px) {
+      .kpi-grid, .mini-grid { grid-template-columns: repeat(2, 1fr); }
+      .pipeline, .status-strip { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .kpi-grid, .mini-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body data-lang="en">
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand"><span class="brand-dot"></span> PathRisk</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#abstract"><span class="lang-en">Abstract</span><span class="lang-zh">摘要</span></a>
+          <a href="#method"><span class="lang-en">Method</span><span class="lang-zh">方法架构</span></a>
+          <a href="#results"><span class="lang-en">Results</span><span class="lang-zh">实验结果</span></a>
+          <a href="#reproduce"><span class="lang-en">Reproduce</span><span class="lang-zh">复现指南</span></a>
+          <a href="#citation"><span class="lang-en">BibTeX</span><span class="lang-zh">引用</span></a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="btn-zh" onclick="setLang('zh')">中文</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="venue-badge">
+        <span class="lang-en">Submitted to Future Transportation (2026) &middot; Exact Certification Framework</span>
+        <span class="lang-zh">投稿至 Future Transportation (2026) &middot; 路径级风险精确认证框架</span>
+      </div>
+      <h1>
+        <span class="lang-en">Certifying Path-Level Co-Exposure Ambiguity Under Aggregate and Anonymous Traffic Observations</span>
+        <span class="lang-zh">聚合与匿名交通观测下的路径级联合暴露不确定性精确认证</span>
+      </h1>
+      <div class="authors">
+        <span class="lang-en">Baoyang Han</span>
+        <span class="lang-zh">韩博扬 (Baoyang Han)</span>
+      </div>
+      <div class="affiliation">
+        <span class="lang-en">Sichuan University, Chengdu 610065, China</span>
+        <span class="lang-zh">四川大学，中国成都 610065</span>
+      </div>
+
+      <div class="btn-group">
+        <a class="btn btn-accent" href="https://github.com/hanbaoyang1-ship-it/PathRisk" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span class="lang-en">GitHub Code</span><span class="lang-zh">GitHub 代码仓库</span>
+        </a>
+        <a class="btn btn-primary" href="https://github.com/hanbaoyang1-ship-it/PathRisk/releases" target="_blank" rel="noopener">
+          <span class="lang-en">Frozen Archives &amp; Releases</span><span class="lang-zh">实验归档与 Release</span>
+        </a>
+        <a class="btn" href="results/pathrisk_submission_ledger_v1.csv" target="_blank" rel="noopener">
+          <span class="lang-en">631-Row Ledger (CSV)</span><span class="lang-zh">631 行认证账本 (CSV)</span>
+        </a>
+        <a class="btn" href="#citation">
+          <span class="lang-en">BibTeX</span><span class="lang-zh">引用格式</span>
+        </a>
+      </div>
+
+      <!-- KPI Highlight Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value">20.55M</div>
+          <div class="kpi-label">
+            <span class="lang-en">Origin-DAG routes scaled on Barcelona without enumerating paths</span>
+            <span class="lang-zh">巴塞罗那路网扩展至 2055 万条起点 DAG 路径，全程无需路径枚举</span>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">60 / 60</div>
+          <div class="kpi-label">
+            <span class="lang-en">Optimal tasks (within 4.55&times;10<sup>&minus;14</sup> pp vs. Path-LP &amp; CG)</span>
+            <span class="lang-zh">60 项经典基线任务 100% 最优（端点误差 &le; 4.55&times;10<sup>&minus;14</sup> pp）</span>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">58 / 58</div>
+          <div class="kpi-label">
+            <span class="lang-en">Local-sensor closures certified in the full legal simple-path space</span>
+            <span class="lang-zh">58 条匿名传感器闭合记录全部完成全合法简单路径空间精确认证</span>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">81 / 81</div>
+          <div class="kpi-label">
+            <span class="lang-en">Noisy cells certified open under actual nonlinear BPR gap &le; 10<sup>&minus;4</sup></span>
+            <span class="lang-zh">1%&ndash;2% 观测噪声下 81 组测试全部在真实非线性 BPR 约束下认证开放</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Teaser / Framework Figure -->
+      <div class="figure-card">
+        <img src="figures/fig2_framework.png" alt="PathRisk Screen-Solve-Verify Architecture" onclick="openLightbox(this)" />
+        <div class="figure-caption">
+          <span class="lang-en"><strong>Figure 2. Overview of the PathRisk Screen&ndash;Solve&ndash;Verify architecture.</strong> Pairs closed by LP-free dimensionless screening (<em>U</em><sub>scr</sub> &le; &epsilon;) bypass linear programming entirely; remaining pairs are solved via origin-pruned compact product-DAG LP and independently verified through exact integer DP upper bounds (<em>U</em>), sparse rational dual-world lower witnesses (<em>L</em>), and three-tier full simple-path lifting. (Click image to zoom)</span>
+          <span class="lang-zh"><strong>图 2. PathRisk「筛选&ndash;求解&ndash;验证（Screen&ndash;Solve&ndash;Verify）」架构总览。</strong>无 LP 无量纲筛查层可秒级闭合确定性路段对；其余路段对经由起点剪枝紧凑乘积 DAG 线性规划求解，并独立通过精确整数动态规划上界（<em>U</em>）、稀疏有理数双世界下界见证（<em>L</em>）以及三层全合法简单路径提升完成与求解器无关的数学认证。（点击图片可放大）</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Abstract -->
+  <section id="abstract">
+    <div class="container">
+      <h2>
+        <span class="lang-en">Abstract</span>
+        <span class="lang-zh">论文摘要</span>
+      </h2>
+      <div class="abstract-box">
+        <span class="lang-en">
+          Aggregate link flows under static user equilibrium uniquely determine linear link-additive network metrics, yet route flows remain non-unique. Consequently, nonlinear path-level risk functionals such as joint co-exposure to two non-adjacent links&mdash;which governs double-disruption delay variance&mdash;can exhibit substantial epistemic ambiguity even when origin-destination (OD) demands, link volumes, and anonymous local traffic observations are known. This study develops <strong>PathRisk</strong>, a scalable <em>Screen&ndash;Solve&ndash;Verify</em> framework for computing mathematically valid, solver-independent upper and lower certificates on path-level co-exposure risk without enumerating candidate routes. An exact symmetric Bureau of Public Roads (BPR) counterexample first proves that even under exact Wardrop equilibrium and complete knowledge of all contiguous anonymous sub-path counts up to length five, co-exposure width can remain locked at 50 percentage points (pp). To evaluate large urban road networks up to 20.55 million directed acyclic graph paths, the framework combines dimensionless integer-price screening, origin-pruned compact product-graph linear programming, exact integer dynamic programming upper bounds, sparse rational dual-world lower witnesses, and a three-tier lift from origin-DAG closures to the full legal simple-path space. Across five standard Transportation Networks for Research (TNTP) benchmarks, 46 of 150 stratified link pairs are certified open under OD-link observations (median exact lower bound 0.1943 pp; 31/46 &ge; 0.10 pp), while single-point maximum-entropy estimates incur a median worst-case relative error of 48.24%. Anonymous turning counts and 32 blind local windows close 8/46 and 17/46 open pairs, respectively, and all 58 historical sensor closures are certified in the full legal simple-path space (maximum upper bound 9.10&times;10<sup>&minus;6</sup> pp). Under 1%&ndash;2% observation noise with outward-certified nonlinear BPR equilibrium gap &le; 10<sup>&minus;4</sup>, all 81 tested cells are certified open. Against explicit path linear programming and column generation across 60 frozen tasks, PathRisk achieves 60/60 optimality with endpoint agreement within 4.55&times;10<sup>&minus;14</sup> pp.
+        </span>
+        <span class="lang-zh">
+          在静态用户均衡（UE）下，聚合路段流量可以唯一确定线性可加路网指标，但底层路径流量分布并不唯一。因此，即便已知起讫点（OD）需求、全网路段流量以及匿名局部交通观测，诸如「同时途经两条非相邻路段的联合暴露比例（Co-Exposure，直接决定双重中断下的延误方差）」这类非线性路径级风险泛函仍可能存在显著的认知不确定性。本研究提出可扩展的 <strong>PathRisk</strong>「筛选&ndash;求解&ndash;验证（Screen&ndash;Solve&ndash;Verify）」框架，无需枚举候选路径即可计算数学严格、独立于求解器的联合暴露精确上下界认证。研究首先构造了精确对称 BPR 反例，证明即使在精确 Wardrop 均衡且掌握全部长度 &le; 5 的连续匿名子路径计数时，联合暴露区间宽度仍可被锁定在 <strong>50 个百分点（pp）</strong>。为扩展至高达 2055 万条起点 DAG 路径的大规模城市路网，框架融合了无量纲整数价格筛查、起点剪枝紧凑乘积图线性规划、精确整数动态规划上界、稀疏有理数双世界下界见证以及从起点 DAG 到全合法简单路径空间的三层认证提升。在 5 个标准 TNTP 基准路网的 150 对分层路段中，46 对在 OD-路段观测下认证开放（精确下界中位数 0.1943 pp，31/46 &ge; 0.10 pp），而最大熵（MEUE）单点估计的最坏相对误差中位数高达 48.24%。匿名转向计数与 32 个盲选局部窗口分别闭合了 8/46 与 17/46 对开放路段，且全部 58 条历史传感器闭合记录均在全合法简单路径空间完成认证（最大上界 9.10&times;10<sup>&minus;6</sup> pp）。在 1%&ndash;2% 观测噪声且外包认证真实非线性 BPR 均衡间隙 &le; 10<sup>&minus;4</sup> 条件下，81/81 组测试全部认证开放。在 60 项冻结任务上对比显式路径规划与列生成，PathRisk 取得 60/60 全部最优，端点一致精度达 4.55&times;10<sup>&minus;14</sup> pp。
+        </span>
+      </div>
+      <div class="keywords">
+        <span class="tag">Traffic Network Observability</span>
+        <span class="tag">Route-Flow Non-Uniqueness</span>
+        <span class="tag">Co-Exposure Risk</span>
+        <span class="tag">Partial Identification</span>
+        <span class="tag">Exact Certification</span>
+        <span class="tag">Anonymous Traffic Sensors</span>
+        <span class="tag">User Equilibrium</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method & Counterexample -->
+  <section id="method" class="bg-subtle">
+    <div class="container">
+      <h2>
+        <span class="lang-en">Methodology &amp; Analytic Limit</span>
+        <span class="lang-zh">核心方法与局部匿名观测理论极限</span>
+      </h2>
+      <p class="section-lead">
+        <span class="lang-en">PathRisk treats floating-point LP solvers strictly as untrusted proposal engines and audits every reported classification in exact arbitrary-precision integer and rational arithmetic.</span>
+        <span class="lang-zh">PathRisk 将浮点线性规划求解器严格视为「不可信提案引擎」，所有最终的开放/闭合判定均通过任意精度整数与有理数算术独立复核。</span>
+      </p>
+
+      <div class="pipeline">
+        <div class="stage-card">
+          <div class="stage-num">Layer 1 &middot; Screen</div>
+          <h3>
+            <span class="lang-en">LP-Free Dimensionless Screening</span>
+            <span class="lang-zh">无 LP 无量纲价格筛查</span>
+          </h3>
+          <p>
+            <span class="lang-en">Normalizes link travel times by mean trip cost into bitwise unit-invariant integers and runs 14 pure-integer full-DAG DPs across a 7-point slope grid, closing easy pairs in milliseconds without calling any LP solver.</span>
+            <span class="lang-zh">利用全网平均出行成本归一化路段阻抗，生成对时间单位比特级不变的整数代价，通过 7 点斜率网格上的 14 次纯整数 DAG 动态规划快速筛除确定性路段对。</span>
+          </p>
+        </div>
+        <div class="stage-card">
+          <div class="stage-num">Layer 2 &middot; Solve</div>
+          <h3>
+            <span class="lang-en">Origin-Pruned Product-DAG LP</span>
+            <span class="lang-zh">起点剪枝紧凑乘积 DAG 规划</span>
+          </h3>
+          <p>
+            <span class="lang-en">Embeds anonymous turn line-graphs or Aho&ndash;Corasick multi-window automata with a 2-bit target mask, expanding states only for origins able to reach target links or active windows, solved via HiGHS without path enumeration.</span>
+            <span class="lang-zh">将匿名转向线图或 Aho&ndash;Corasick 多窗口自动机与 2-bit 目标掩码嵌入乘积状态图，仅对可达目标或窗口的起点展开状态，由 HiGHS 直接求解而不枚举路径。</span>
+          </p>
+        </div>
+        <div class="stage-card">
+          <div class="stage-num">Layer 3 &middot; Verify</div>
+          <h3>
+            <span class="lang-en">Exact Verification &amp; Full-Path Lift</span>
+            <span class="lang-zh">独立精确认证与全简单路径提升</span>
+          </h3>
+          <p>
+            <span class="lang-en">Certifies upper bounds <em>U</em> via exact integer DP over scaled duals and lower bounds <em>L</em> via exact rational dual-world witnesses (<code>Fraction</code>), then lifts closures to the full legal simple-path space via a 3-tier hierarchy.</span>
+            <span class="lang-zh">基于缩放整数对偶的精确整数 DP 认证上界 <em>U</em>，基于稀疏有理数双世界流（<code>Fraction</code>）认证下界 <em>L</em>，再通过三层提升机制将闭合证明扩展至全合法简单路径空间。</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="status-strip">
+        <div class="status-pill status-closed">
+          <span class="lang-en"><strong>Certified Closed:</strong> Independently verified valid upper bound <em>U</em> &le; 10<sup>&minus;5</sup> pp over the declared path space.</span>
+          <span class="lang-zh"><strong>认证闭合 (Certified Closed)：</strong>经独立验证的有效上界满足 <em>U</em> &le; 10<sup>&minus;5</sup> pp。</span>
+        </div>
+        <div class="status-pill status-open">
+          <span class="lang-en"><strong>Certified Open:</strong> Feasible rational dual-world witness (<em>f</em><sup>+</sup>, <em>f</em><sup>&minus;</sup>) verified to satisfy <em>L</em> = <em>R<sub>ab</sub></em>(<em>f</em><sup>+</sup>) &minus; <em>R<sub>ab</sub></em>(<em>f</em><sup>&minus;</sup>) &gt; 10<sup>&minus;5</sup> pp.</span>
+          <span class="lang-zh"><strong>认证开放 (Certified Open)：</strong>构造可行有理数双世界见证满足 <em>L</em> = <em>R<sub>ab</sub></em>(<em>f</em><sup>+</sup>) &minus; <em>R<sub>ab</sub></em>(<em>f</em><sup>&minus;</sup>) &gt; 10<sup>&minus;5</sup> pp。</span>
+        </div>
+        <div class="status-pill status-lift">
+          <span class="lang-en"><strong>Three-Tier Lift (Theorem 1):</strong> Tier 1 analytic reduced-cost extension &rarr; Tier 2 full-graph pricing &rarr; Tier 3 cyclic outer LP.</span>
+          <span class="lang-zh"><strong>三层全路径提升（定理 1）：</strong>第 1 层解析约简成本扩展 &rarr; 第 2 层全图定价 &rarr; 第 3 层含环外松弛 LP。</span>
+        </div>
+      </div>
+
+      <!-- Figure 1: Analytic Counterexample -->
+      <div class="figure-card">
+        <img src="figures/fig1_counterexample.png" alt="Exact Symmetric BPR Analytic Counterexample" onclick="openLightbox(this)" />
+        <div class="figure-caption">
+          <span class="lang-en"><strong>Figure 1. Exact symmetric BPR merge&ndash;corridor&ndash;split counterexample (Proposition 1).</strong> (a) 12-node, 13-link topology with target links <em>a</em> = (0, 2) and <em>b</em> = (9, 10) separated by a 5-link shared corridor; all links share <em>t<sub>e</sub></em>(<em>x<sub>e</sub></em>) = 1 + 0.15(<em>x<sub>e</sub></em>/100)<sup>4</sup>. (b) Three observationally equivalent exact Wardrop path-flow worlds (exact route cost 783/80, gap = 0) matching all 55 contiguous anonymous sub-path windows of length 1&ndash;5 while spanning <em>R<sub>ab</sub></em> &isin; [0, 50] pp.</span>
+          <span class="lang-zh"><strong>图 1. 精确对称 BPR 汇合&ndash;走廊&ndash;分流反例（命题 1）。</strong>(a) 12 节点 13 路段拓扑结构，目标路段 <em>a</em> 与 <em>b</em> 被 5 条共享走廊路段隔开；(b) 三个观测完全等价的精确 Wardrop 均衡路径流世界（精确路径阻抗 783/80，均衡间隙为 0），在全部 55 个长度 1&ndash;5 的连续匿名子路径窗口计数完全一致的情况下，联合暴露风险仍横跨 [0, 50] pp。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experimental Results (Tabs with Figures + Tables) -->
+  <section id="results">
+    <div class="container">
+      <h2>
+        <span class="lang-en">Experimental Results</span>
+        <span class="lang-zh">核心实验结果</span>
+      </h2>
+      <p class="section-lead">
+        <span class="lang-en">Switch tabs below to inspect all four publication result panels, accompanying high-resolution figures (click any figure to zoom), and audited numerical tables across five TNTP urban benchmarks.</span>
+        <span class="lang-zh">点击下方标签页切换查看四组核心实验图（支持点击放大）及 5 个 TNTP 城市路网的精确认证数据表。</span>
+      </p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="switchTab(event, 'tab-cohort')">
+          <span class="lang-en">1. Cohort &amp; Local Sensors</span><span class="lang-zh">1. 分层队列与局部传感器</span>
+        </button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab-effect')">
+          <span class="lang-en">2. Effect Size &amp; MEUE Error</span><span class="lang-zh">2. 效应量与 MEUE 误差</span>
+        </button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab-fullnoise')">
+          <span class="lang-en">3. Full Simple-Path &amp; BPR Noise</span><span class="lang-zh">3. 全简单路径与 BPR 噪声</span>
+        </button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab-baselines')">
+          <span class="lang-en">4. Classical Baselines (60 Tasks)</span><span class="lang-zh">4. 经典基线对比（60 任务）</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: Cohort & Local Sensors -->
+      <div id="tab-cohort" class="tab-panel active">
+        <div class="figure-card">
+          <img src="figures/fig3_cohort_observations.png" alt="Unified 150 Stratification and Local Anonymous Sensor Closures" onclick="openLightbox(this)" />
+          <div class="figure-caption">
+            <span class="lang-en"><strong>Figure 3. Stratified prevalence and local anonymous sensor closure rates.</strong> (a) Open share under <code>OD_LINK</code> across hop-distance strata, revealing a monotonic rise from 10.0% (1&ndash;2 hops) to 50.0% (&ge; 6 hops) in medium-to-large cities (Anaheim, Winnipeg, Barcelona). (b) Full legal simple-path certified closures among the 46 open pairs under <code>ANON_TURN</code> and blind <code>WIN32</code> across release thresholds <em>k</em><sub>min</sub> &isin; {0, 10, 50}, highlighting strict-censoring reopening of <code>EMA s009</code> at <em>k</em><sub>min</sub> = 50.</span>
+            <span class="lang-zh"><strong>图 3. 分层开放比例与局部匿名传感器闭合率。</strong>(a) OD-路段观测下不同跳距分层的开放比例：在中大型城市（Anaheim、Winnipeg、Barcelona）中，不确定性随空间距离单调攀升，从 1&ndash;2 跳的 10.0% 升至 &ge; 6 跳的 50.0%；(b) 46 对开放路段在匿名转向与盲选 32 窗口（含发布阈值 <em>k</em><sub>min</sub> &isin; {0, 10, 50}）下的全简单路径认证闭合数，标注了 <em>k</em><sub>min</sub> = 50 时 <code>EMA s009</code> 的严格审查重开现象。</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Network</th>
+                <th>Nodes</th>
+                <th>Pos. Links</th>
+                <th>Origin-DAG Paths</th>
+                <th>OD_LINK (Open / Closed)</th>
+                <th>ANON_TURN Closed</th>
+                <th>WIN32 (k=0, 10)</th>
+                <th>WIN32 (k=50)</th>
+                <th>Full-Path Max U (pp)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>SiouxFalls</strong></td>
+                <td>24</td>
+                <td>76</td>
+                <td>2,247</td>
+                <td>17 / 13</td>
+                <td>3 / 17</td>
+                <td>6 / 17</td>
+                <td>6 / 17</td>
+                <td>1.34&times;10<sup>&minus;8</sup></td>
+              </tr>
+              <tr>
+                <td><strong>EMA</strong></td>
+                <td>74</td>
+                <td>182</td>
+                <td>5,578</td>
+                <td>6 / 24</td>
+                <td>0 / 6</td>
+                <td>3 / 6</td>
+                <td>2 / 6</td>
+                <td>8.51&times;10<sup>&minus;10</sup></td>
+              </tr>
+              <tr>
+                <td><strong>Anaheim</strong></td>
+                <td>416</td>
+                <td>858</td>
+                <td>12,884</td>
+                <td>3 / 27</td>
+                <td>1 / 3</td>
+                <td>1 / 3</td>
+                <td>1 / 3</td>
+                <td>1.54&times;10<sup>&minus;7</sup></td>
+              </tr>
+              <tr>
+                <td><strong>Winnipeg</strong></td>
+                <td>1,052</td>
+                <td>2,454</td>
+                <td>315,994</td>
+                <td>12 / 18</td>
+                <td>1 / 12</td>
+                <td>2 / 12</td>
+                <td>2 / 12</td>
+                <td>9.00&times;10<sup>&minus;6</sup></td>
+              </tr>
+              <tr>
+                <td><strong>Barcelona</strong></td>
+                <td>1,020</td>
+                <td>2,039</td>
+                <td>20,550,280</td>
+                <td>8 / 22</td>
+                <td>3 / 8</td>
+                <td>5 / 8</td>
+                <td>5 / 8</td>
+                <td>9.10&times;10<sup>&minus;6</sup></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Total</td>
+                <td>&mdash;</td>
+                <td>&mdash;</td>
+                <td>Up to 20.55M</td>
+                <td>46 / 104 (30.7%)</td>
+                <td>8 / 46 (17.4%)</td>
+                <td>17 / 46 (37.0%)</td>
+                <td>16 / 46 (34.8%)</td>
+                <td>9.10&times;10<sup>&minus;6</sup></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 2: Effect Size & MEUE Error -->
+      <div id="tab-effect" class="tab-panel">
+        <div class="figure-card">
+          <img src="figures/fig4_intervals_effectsize.png" alt="Certified OD-Link Risk Intervals and Zero-Recomputation Effect-Size Sensitivity" onclick="openLightbox(this)" />
+          <div class="figure-caption">
+            <span class="lang-en"><strong>Figure 4. Magnitude and operational significance of co-exposure ambiguity on the 46 open pairs.</strong> (a) Certified <code>OD_LINK</code> co-exposure intervals [<em>R</em><sub>lo</sub>, <em>R</em><sub>hi</sub>] sorted by certified lower width on a symlog scale, overlaid with global MEUE point estimates (black ticks). (b) Zero-recomputation materiality threshold sensitivity profile across any operational threshold <em>t'</em> (upper and lower certificates agree within 2.74&times;10<sup>&minus;8</sup> pp).</span>
+            <span class="lang-zh"><strong>图 4. 46 对开放路段的联合暴露不确定性量级与运行显著性。</strong>(a) 按精确下界宽度排序的认证风险区间（对数坐标）及全局最大熵（MEUE）单点估计值（黑色竖线）；(b) 零重算实用阈值敏感性曲线（因上下界差距 &le; 2.74&times;10<sup>&minus;8</sup> pp，可在任意运行容忍阈值 <em>t'</em> 下直接读取开放与闭合数量）。</span>
+          </div>
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini-card">
+            <div class="mini-val">0.1943 pp</div>
+            <div class="mini-desc">
+              <span class="lang-en">Median exact rational OD-link lower bound (42/46 &ge; 0.01 pp; 31/46 &ge; 0.10 pp; max 1.244 pp)</span>
+              <span class="lang-zh">OD-路段精确下界中位数（42/46 &ge; 0.01 pp；31/46 &ge; 0.10 pp；最大 1.244 pp）</span>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-val">48.24%</div>
+            <div class="mini-desc">
+              <span class="lang-en">Median worst-case relative error of global MEUE point estimates (23/46 &ge; 50%; 18/46 &ge; 100%)</span>
+              <span class="lang-zh">全局 MEUE 单点估计的最坏相对误差中位数（23/46 &ge; 50%；18/46 &ge; 100%）</span>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-val">54.3% (25/46)</div>
+            <div class="mini-desc">
+              <span class="lang-en">Open pairs admitting &ge; 2&times; worst-case risk multiplier (16/46 admit exact 0 pp lower bound)</span>
+              <span class="lang-zh">开放路段对允许至少 2 倍最坏风险放大倍数（其中 16/46 精确下界为 0 pp）</span>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-val">Up to 1.329&times;</div>
+            <div class="mini-desc">
+              <span class="lang-en">Unit-delay variance ratio (EMA s003; 14/46 &ge; 1.10&times;) and up to 17.79 pp conditional double-delay spread</span>
+              <span class="lang-zh">单位延误方差比最高达 1.329 倍（EMA s003），受影响群体双重延误占比跨度最高达 17.79 pp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Full Simple-Path & Nonlinear BPR Noise -->
+      <div id="tab-fullnoise" class="tab-panel">
+        <div class="figure-card">
+          <img src="figures/fig5_fullpath_and_noise.png" alt="Full Legal Simple-Path Closures and Nonlinear BPR Noise Witnesses" onclick="openLightbox(this)" />
+          <div class="figure-caption">
+            <span class="lang-en"><strong>Figure 5. Full simple-path closure certification and noisy nonlinear BPR existence audits.</strong> (a) Certified full legal simple-path upper bounds <em>U</em> across all 25 independent jobs covering 58 historical sensor closures (18 Tier 1 reduced-cost extension, 4 Tier 2 full-graph pricing, 3 Tier 3 full-cyclic outer LP); all lie strictly below &epsilon; = 10<sup>&minus;5</sup> pp. (b) Certified existence lower bounds <em>L</em> vs. certified actual nonlinear BPR gap upper bounds across all 81 noise cells (67 retained + 14 step-scaled repaired witnesses).</span>
+            <span class="lang-zh"><strong>图 5. 全合法简单路径闭合认证与非线性 BPR 噪声存在性审计。</strong>(a) 覆盖全部 58 条历史传感器闭合记录的 25 个独立认证任务均严格低于阈值 &epsilon; = 10<sup>&minus;5</sup> pp（18 个第 1 层解析扩展、4 个第 2 层全图定价、3 个第 3 层含环外 LP）；(b) 81 组噪声测试（67 组直接保留 + 14 组有理步长修复）全部满足真实非线性 BPR 间隙上界 &le; 10<sup>&minus;4</sup> 且下界 <em>L</em> &gt; 10<sup>&minus;5</sup> pp。</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Observation Mode</th>
+                <th>Certified Open</th>
+                <th>Repaired Witnesses</th>
+                <th>Min L (pp)</th>
+                <th>Median L (pp)</th>
+                <th>Max Actual BPR Gap Upper</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>OD_LINK</strong></td>
+                <td><span class="badge-ok">27 / 27</span></td>
+                <td>3</td>
+                <td>0.00301</td>
+                <td>0.05700</td>
+                <td>5.99&times;10<sup>&minus;5</sup></td>
+              </tr>
+              <tr>
+                <td><strong>ANON_TURN</strong></td>
+                <td><span class="badge-ok">27 / 27</span></td>
+                <td>8</td>
+                <td>0.00206</td>
+                <td>0.00555</td>
+                <td>9.18&times;10<sup>&minus;5</sup></td>
+              </tr>
+              <tr>
+                <td><strong>WIN32</strong></td>
+                <td><span class="badge-ok">27 / 27</span></td>
+                <td>3</td>
+                <td>0.00206</td>
+                <td>0.00742</td>
+                <td>8.71&times;10<sup>&minus;5</sup></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>All Modes (R2&ndash;R4)</td>
+                <td>81 / 81</td>
+                <td>14</td>
+                <td>0.00206</td>
+                <td>0.01169</td>
+                <td>9.18&times;10<sup>&minus;5</sup> (&le; 10<sup>&minus;4</sup>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          <span class="lang-en">Evaluated on 9 representative pairs across SiouxFalls, Anaheim, and Winnipeg under regimes R2 (1% link/sensor noise), R3 (2% link/sensor noise), and R4 (1% link/sensor/OD allowance, audited with fixed OD). Even strictly closed zero-noise controls reopen immediately under 1% measurement error.</span>
+          <span class="lang-zh">在 SiouxFalls、Anaheim 与 Winnipeg 的 9 对代表性路段上测试 R2（1% 路段/传感器噪声）、R3（2% 噪声）与 R4（含 1% OD 容差、固定 OD 审计）情景；即使零噪声下严格闭合的路段对，在 1% 测量误差下亦立即重开。</span>
+        </p>
+      </div>
+
+      <!-- TAB 4: Classical Baselines -->
+      <div id="tab-baselines" class="tab-panel">
+        <div class="figure-card">
+          <img src="figures/fig6_baselines.png" alt="Baseline Completion Reliability and Runtime Scaling Across 60 Frozen Tasks" onclick="openLightbox(this)" />
+          <div class="figure-caption">
+            <span class="lang-en"><strong>Figure 6. Baseline completion reliability and runtime scaling across 60 frozen tasks.</strong> (a) Task completion matrix across five networks and three observation modes comparing PathRisk (60/60), 600 s Column Generation (54/60), and Explicit Path-LP (45/60). (b) Single-process wall-clock runtime distribution (log scale) for optimal tasks; black horizontal bars indicate per-network medians.</span>
+            <span class="lang-zh"><strong>图 6. 60 项冻结任务上的基线完成可靠性与运行时间扩展性。</strong>(a) 5 个路网 &times; 3 种观测模式下的完成矩阵：PathRisk 完成 60/60，600 秒预算列生成完成 54/60，显式路径 LP 完成 45/60；(b) 单线程最优任务耗时分布（对数坐标），黑色横条为各路网中位数。</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Network</th>
+                <th>Method</th>
+                <th>Optimal</th>
+                <th>Max Endpoint Diff (pp)</th>
+                <th>Median Wall (s)</th>
+                <th>Median RSS (MB)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="3"><strong>SiouxFalls</strong></td>
+                <td><strong>PathRisk</strong></td>
+                <td><span class="badge-ok">12 / 12</span></td>
+                <td>Ref.</td>
+                <td><strong>0.13</strong></td>
+                <td>82.3</td>
+              </tr>
+              <tr>
+                <td>Column Gen.</td>
+                <td>12 / 12</td>
+                <td>1.07&times;10<sup>&minus;14</sup></td>
+                <td>0.30</td>
+                <td>82.1</td>
+              </tr>
+              <tr>
+                <td>Explicit Path-LP</td>
+                <td>12 / 12</td>
+                <td>9.20&times;10<sup>&minus;15</sup></td>
+                <td>0.16</td>
+                <td>82.8</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>EMA</strong></td>
+                <td><strong>PathRisk</strong></td>
+                <td><span class="badge-ok">12 / 12</span></td>
+                <td>Ref.</td>
+                <td><strong>0.25</strong></td>
+                <td>89.1</td>
+              </tr>
+              <tr>
+                <td>Column Gen.</td>
+                <td>12 / 12</td>
+                <td>5.38&times;10<sup>&minus;15</sup></td>
+                <td>0.73</td>
+                <td>89.4</td>
+              </tr>
+              <tr>
+                <td>Explicit Path-LP</td>
+                <td>12 / 12</td>
+                <td>5.22&times;10<sup>&minus;15</sup></td>
+                <td>0.40</td>
+                <td>94.3</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Anaheim</strong></td>
+                <td><strong>PathRisk</strong></td>
+                <td><span class="badge-ok">12 / 12</span></td>
+                <td>Ref.</td>
+                <td><strong>0.68</strong></td>
+                <td>115.2</td>
+              </tr>
+              <tr>
+                <td>Column Gen.</td>
+                <td>12 / 12</td>
+                <td>5.33&times;10<sup>&minus;15</sup></td>
+                <td>2.14</td>
+                <td>106.6</td>
+              </tr>
+              <tr>
+                <td>Explicit Path-LP</td>
+                <td>12 / 12</td>
+                <td>7.27&times;10<sup>&minus;15</sup></td>
+                <td>1.99</td>
+                <td>141.9</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Winnipeg</strong></td>
+                <td><strong>PathRisk</strong></td>
+                <td><span class="badge-ok">12 / 12</span></td>
+                <td>Ref.</td>
+                <td><strong>7.03</strong></td>
+                <td>282.5</td>
+              </tr>
+              <tr>
+                <td>Column Gen.</td>
+                <td>12 / 12</td>
+                <td>7.72&times;10<sup>&minus;15</sup></td>
+                <td>28.93</td>
+                <td>221.8</td>
+              </tr>
+              <tr>
+                <td>Explicit Path-LP</td>
+                <td><span class="badge-warn">9 / 12 (3 timeout)</span></td>
+                <td>1.45&times;10<sup>&minus;14</sup></td>
+                <td>550.79</td>
+                <td>2,521.2</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Barcelona</strong></td>
+                <td><strong>PathRisk</strong></td>
+                <td><span class="badge-ok">12 / 12</span></td>
+                <td>Ref.</td>
+                <td><strong>21.00</strong></td>
+                <td>307.9</td>
+              </tr>
+              <tr>
+                <td>Column Gen.</td>
+                <td><span class="badge-warn">6 / 12 (6 hit 600s)</span></td>
+                <td>4.54&times;10<sup>&minus;14</sup></td>
+                <td>249.09</td>
+                <td>404.7</td>
+              </tr>
+              <tr>
+                <td>Explicit Path-LP</td>
+                <td><span class="badge-warn">0 / 12 (20.55M cap)</span></td>
+                <td>&mdash;</td>
+                <td>&mdash;</td>
+                <td>&mdash;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reproducibility -->
+  <section id="reproduce" class="bg-subtle">
+    <div class="container">
+      <h2>
+        <span class="lang-en">Reproducibility &amp; Independent Audit</span>
+        <span class="lang-zh">复现与独立验证</span>
+      </h2>
+      <p class="section-lead">
+        <span class="lang-en">All experiments execute single-threaded on CPU with Python 3.10+, NumPy, SciPy, and native HiGHS. Synthetic self-tests require no external dataset download; full verify-only replay of frozen certificates uses the archives in GitHub Releases.</span>
+        <span class="lang-zh">所有实验均在单线程 CPU 环境下运行（Python 3.10+、NumPy、SciPy 与 HiGHS）。无需下载外部路网即可一键运行全套合成自测，下载 Release 归档即可独立回放验证全部冻结证书。</span>
+      </p>
+      <div class="code-box">
+        <button class="copy-btn" id="copyCmdBtn" onclick="copyText('cmdCode', 'copyCmdBtn')">Copy</button>
+        <pre id="cmdCode">git clone https://github.com/hanbaoyang1-ship-it/PathRisk.git
+cd PathRisk
+pip install -r requirements.txt
+python run_all_selftests.py</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX Citation -->
+  <section id="citation">
+    <div class="container">
+      <h2>
+        <span class="lang-en">Citation</span>
+        <span class="lang-zh">论文引用 (BibTeX)</span>
+      </h2>
+      <p class="section-lead">
+        <span class="lang-en">If you find PathRisk, the frozen TNTP manifests, or the 631-row authoritative certificate ledger useful in your research, please cite:</span>
+        <span class="lang-zh">如果 PathRisk 框架、冻结实验清单或 631 行精确认证账本对你的研究有帮助，欢迎引用：</span>
+      </p>
+      <div class="code-box">
+        <button class="copy-btn" id="copyBibBtn" onclick="copyText('bibtexCode', 'copyBibBtn')">Copy BibTeX</button>
+        <pre id="bibtexCode">@article{han2026pathrisk,
+  title   = {Certifying Path-Level Co-Exposure Ambiguity Under Aggregate and Anonymous Traffic Observations},
+  author  = {Han, Baoyang},
+  journal = {Future Transportation},
+  year    = {2026},
+  note    = {Manuscript submitted for publication. Code and frozen archives: https://github.com/hanbaoyang1-ship-it/PathRisk}
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>
+        &copy; 2026 Baoyang Han (Sichuan University) &middot;
+        <a href="https://github.com/hanbaoyang1-ship-it/PathRisk" target="_blank" rel="noopener">GitHub</a> &middot;
+        <a href="https://github.com/hanbaoyang1-ship-it/PathRisk/blob/main/REPRODUCE.md" target="_blank" rel="noopener">REPRODUCE.md</a> &middot;
+        <a href="https://github.com/hanbaoyang1-ship-it/PathRisk/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Zoomed Figure" />
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    }
+
+    function switchTab(event, panelId) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.remove('active'));
+      event.currentTarget.classList.add('active');
+      document.getElementById(panelId).classList.add('active');
+    }
+
+    function openLightbox(imgEl) {
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      lbImg.src = imgEl.src;
+      lbImg.alt = imgEl.alt;
+      lb.classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    function copyText(preId, btnId) {
+      const code = document.getElementById(preId).innerText;
+      const btn = document.getElementById(btnId);
+      const original = btn.textContent;
+      const setCopied = () => {
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(setCopied);
+      } else {
+        const area = document.createElement('textarea');
+        area.value = code;
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        document.body.removeChild(area);
+        setCopied();
+      }
+    }
+  </script>
+</body>
+</html>

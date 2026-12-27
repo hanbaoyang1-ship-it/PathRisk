@@ -1,0 +1,31 @@
+{
+  "mode": "full",
+  "total_solves": 48,
+  "counts_by_role_and_noise": {
+    "od_link_closed_control__dw=0.000": {
+      "closed": 6
+    },
+    "od_link_closed_control__dw=0.005": {
+      "closed": 6
+    },
+    "od_link_closed_control__dw=0.010": {
+      "closed": 6
+    },
+    "od_link_closed_control__dw=0.020": {
+      "closed": 6
+    },
+    "sensor_closed_od_open__dw=0.000": {
+      "closed": 6
+    },
+    "sensor_closed_od_open__dw=0.005": {
+      "open_lp": 6
+    },
+    "sensor_closed_od_open__dw=0.010": {
+      "open_lp": 6
+    },
+    "sensor_closed_od_open__dw=0.020": {
+      "open_lp": 6
+    }
+  },
+  "wall_s": 333.203
+}

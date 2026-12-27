@@ -1,0 +1,14 @@
+{
+  "version": "10.5",
+  "planned_jobs": 25,
+  "completed_jobs": 25,
+  "planned_historical_records": 58,
+  "job_statuses": {
+    "certified_closed_full_simple": 25
+  },
+  "record_statuses": {
+    "certified_closed_full_simple": 58
+  },
+  "complete": true,
+  "scope": "frozen D1 historical closures only; 58 rows are not independent; no open inference from unresolved"
+}

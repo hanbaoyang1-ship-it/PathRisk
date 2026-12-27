@@ -1,0 +1,22 @@
+{
+  "version": "10.4.1",
+  "planned_jobs": 5,
+  "completed_jobs": 5,
+  "planned_repair_cell_records": 15,
+  "audited_repair_cell_records": 15,
+  "planned_candidate_audits": 25,
+  "completed_candidate_audits": 25,
+  "unified_records": 81,
+  "original_open": 67,
+  "original_unresolved": 14,
+  "actions": {
+    "retained_original": 67,
+    "repaired": 14
+  },
+  "final_statuses": {
+    "certified_open_actual_gap": 81
+  },
+  "final_open": 81,
+  "complete": true,
+  "scope": "frozen 27 cells x 3 regimes; existence lower bounds only; fixed OD even in R4"
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "planned": 8,
+  "recorded": 8,
+  "status_counts": {
+    "unresolved": 6,
+    "optimal": 2
+  },
+  "new_optimal": 2,
+  "optimal_within_240s": 0,
+  "optimal_within_600s": 2,
+  "clock_audit_fail_or_missing": 0,
+  "endpoint_disagreements": 0,
+  "premature_solver_time_limit_calls": 0
+}

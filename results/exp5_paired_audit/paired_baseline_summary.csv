@@ -1,0 +1,13 @@
+baseline,network,shared_optimal,median_ratio,min_ratio,max_ratio,pathrisk_faster_count,baseline_faster_count,max_endpoint_diff_pp
+cg,SiouxFalls,12/12,2.2148,1.7127,3.9625,12,0,1.069e-14
+cg,Eastern-Massachusetts,12/12,2.8156,0.8263,4.8181,10,2,5.412e-15
+cg,Anaheim,12/12,3.1043,1.4765,4.393,12,0,5.329e-15
+cg,Winnipeg,12/12,4.8443,0.5276,10.3853,10,2,7.716e-15
+cg,Barcelona,6/12,32.4108,0.3837,54.1495,4,2,4.549e-14
+cg,ALL_SHARED,54/60,3.0705,0.3837,54.1495,48,6,4.549e-14
+explicit,SiouxFalls,12/12,1.2596,0.8947,1.5182,10,2,9.118e-15
+explicit,Eastern-Massachusetts,12/12,1.592,1.0049,1.7837,12,0,5.163e-15
+explicit,Anaheim,12/12,2.7341,0.7911,3.5973,8,4,7.327e-15
+explicit,Winnipeg,9/12,38.7021,9.6988,90.867,9,0,1.449e-14
+explicit,Barcelona,0/12,,,,0,0,
+explicit,ALL_SHARED,45/60,1.6547,0.7911,90.867,39,6,1.449e-14

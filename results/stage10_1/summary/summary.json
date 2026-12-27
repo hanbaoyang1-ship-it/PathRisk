@@ -1,0 +1,45 @@
+{
+  "full_planned_tasks": 23,
+  "recorded_tasks": 23,
+  "mode": "full",
+  "status_counts": [
+    {
+      "method": "cg",
+      "status": "optimal",
+      "count": 4
+    },
+    {
+      "method": "cg",
+      "status": "phase1_unresolved",
+      "count": 1
+    },
+    {
+      "method": "cg",
+      "status": "unresolved",
+      "count": 7
+    },
+    {
+      "method": "explicit",
+      "status": "optimal",
+      "count": 5
+    },
+    {
+      "method": "explicit",
+      "status": "unresolved",
+      "count": 3
+    },
+    {
+      "method": "meue",
+      "status": "old_residual_pass_only",
+      "count": 2
+    },
+    {
+      "method": "meue",
+      "status": "strict_residual_pass_only",
+      "count": 1
+    }
+  ],
+  "endpoint_disagreements": 0,
+  "point_records": 29,
+  "cg_optimal_within_original_240s": 3
+}

@@ -1,0 +1,65 @@
+{
+  "contract": {
+    "version": "9D.1",
+    "task": "all",
+    "tasks_run": [
+      "markov_privacy",
+      "noise_ue",
+      "neareq_clean",
+      "bundle_fair"
+    ],
+    "lp_time": 180.0,
+    "interior_per_lim": 60.0,
+    "privacy_k_mins": [
+      0,
+      10,
+      50
+    ],
+    "noise_regimes": [
+      "R0_exact",
+      "R1_1pct_noUE",
+      "R2_1pct_UE",
+      "R3_2pct_UE",
+      "R4_1pct_OD_UE"
+    ],
+    "threshold": [
+      "1",
+      "100000"
+    ],
+    "inputs": {
+      "stage9d_targets.json": "76b96a1d03f0786ffa90db01223a9b7c5da9fc184a321150e6c3d529c6e2070d",
+      "Anaheim/Anaheim_net.tntp": "de3b8bb4c3b161a0c001bb6b89d33b772d5e0b841d86202246944123a7e1db49",
+      "Anaheim/Anaheim_trips.tntp": "5f79c9835aea8cd106dd42a0ae78611e0f411490b7e1607ca32696abc7d7fd4a",
+      "Anaheim/Anaheim_flow.tntp": "cb288469aa56f55909985d15abd7e7611e2b030e6aa19369060c6e885d769711",
+      "Barcelona/Barcelona_net.tntp": "3847a877842bb473f8b131bf7317b74d107f162cf6d95f8b45aea476386106ca",
+      "Barcelona/Barcelona_trips.tntp": "08d1e9f32eb451aa1affc578f6d6af00415ea6889b013746fd57b679705b86d9",
+      "Barcelona/Barcelona_flow.tntp": "4609a83cdb00a4596a66e1513d2da1492229e7fd4e7e9cb27c422bc40c8fd201",
+      "Eastern-Massachusetts/EMA_net.tntp": "4fe16f405c89a9e34169727743caf5ed1fe8e0fad1ba2d69e4766bb9897cc391",
+      "Eastern-Massachusetts/EMA_trips.tntp": "b36f2a918f8e634fed98ecdfd9e26ee98acc3c885bd0e2e9af209357474b7cda",
+      "SiouxFalls/SiouxFalls_net.tntp": "8b3d33f4dc04319f35009157f8eb76f0d04c69e12a519a3cbd574e01dac75c68",
+      "SiouxFalls/SiouxFalls_trips.tntp": "a197d3356d75c6b6576131542a33b08b6dee23358e07092a0239db231a6ea655",
+      "SiouxFalls/SiouxFalls_flow.tntp": "775bfc85aed947ceb0c3ef84eb3cd16bed9b8b08ea269c9bf1c043e62927f90d",
+      "Winnipeg/Winnipeg_net.tntp": "cff057452547a7576cdfdf8cf6d2fe425db1bea6dda43c922e863d3c935be038",
+      "Winnipeg/Winnipeg_trips.tntp": "8d5ef44a8f40ad45526921ca24250b11ac2f6431da67a5e73b7ca151202c9890",
+      "Winnipeg/Winnipeg_flow.tntp": "a26d94e9377758d4b01388e87cedb8ab13e614498b5c48e3a2e4bb8273993701"
+    },
+    "code": {
+      "dual_bundle.py": "06783c3b91353ba11c4c1021b6bd9a7766d6dbda0f49ef8c29ec55e37c6c5c08",
+      "implicit_dag.py": "c32a8af995bc5869af805fcbf9f8685eea273bdb91d2fd9130ad5ed409181822",
+      "model.py": "76fb0411282c8446fe927e86484c13892cffef3a2208721b360490a4ff22ea8e",
+      "od_certificate.py": "828eb32351e3aced96c5159f37c99d002627bfb95438993fc90f36f74472f1f8",
+      "precision.py": "9de52ab20aab568df77689284af1dae75b4bfc89905dab0a0c553b4fb5c8d777",
+      "primal_witness.py": "c27785e2614c8ddc5ab4f6b2e3ba03da5ecdc84e3d585d7c22a727410667c8df",
+      "risk_lp.py": "f2cdd99e8e02192a468c0adaf87800dfe1b9f759ac8db966523aa671b3e39c78",
+      "run_stage9c.py": "e33d6a78ef45ef15f6ecd247b546e6823d8f273efd5e04f440d1c7a49eb5ea5c",
+      "run_stage9d.py": "0d6196baa4f42cf1838649a3ccef7deef15e8fadf991a53150c9fff3eb7ff0ee",
+      "smooth_dual.py": "5e0bdd5e5641ab2193bad18dfd2b2b3cea00bfad4f19d6609de9939b7a8ca2c9",
+      "stage8_core.py": "f71bef15b97278c3e00cecf8f3c57dc0bc45a0d4548e680c6036ee25e1f2f0c4",
+      "stage9b2_core.py": "ad540ecb52bb45e6e2a557a73825384be0e3ce35d5e95dbd344dc744376bae94",
+      "stage9c_core.py": "43a272005567218775b121bf4aa2932d793c5432bc689e1b226ed0528d0e9b09",
+      "stage9d_core.py": "ad2cd130858344f8f4bfecbff22043cd85039b9f16041836a178c00b841e73a1",
+      "traffic_core.py": "78baa4b5b2dc49f0df5db7656b983327f4fbb59699d549b40d98f1e7af536ab4"
+    }
+  },
+  "identity": "8a4c6afd978aa2c06803304f26960b5636752652e141bd1d0ffca5601c84b20f"
+}

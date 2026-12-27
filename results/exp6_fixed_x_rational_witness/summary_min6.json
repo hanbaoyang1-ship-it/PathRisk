@@ -1,0 +1,19 @@
+{
+  "mode": "min6",
+  "total_rows": 18,
+  "independent_rows": 6,
+  "inherited_rows": 12,
+  "all_L_le_U": true,
+  "counts_by_noise": {
+    "0.005": {
+      "certified_open": 6
+    },
+    "0.01": {
+      "certified_open": 6
+    },
+    "0.02": {
+      "certified_open": 6
+    }
+  },
+  "wall_s": 61.046
+}

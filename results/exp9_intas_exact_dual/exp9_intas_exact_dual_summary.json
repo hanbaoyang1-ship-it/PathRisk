@@ -1,0 +1,18 @@
+{
+  "task": "R-final-1_exact_rational_dual_upper_verification_600_cells",
+  "dual_integer_scale_D": 1000000000000,
+  "total_cells": 600,
+  "all_truth_enclosed_exact": true,
+  "all_L_le_U_exact": true,
+  "all_statuses_unchanged_vs_v2": true,
+  "counts": {
+    "certified_closed": 365,
+    "exact_zero_total": 247,
+    "eps_closed_total": 118,
+    "certified_open": 234,
+    "unresolved": 1
+  },
+  "max_closed_exact_upper_pp": 1.091893017e-09,
+  "max_abs_diff_exact_vs_float_pp": 4.209e-08,
+  "wall_s": 533.41
+}

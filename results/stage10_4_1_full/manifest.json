@@ -1,0 +1,16 @@
+{
+  "version": "10.4.1",
+  "code_sha256": "d6a920e7136c74fa385bc4ac678f8d6e80713e14921614c91fddf4042ef414ba",
+  "lock_sha256": "f23753c06758a4dffa92edef512b11232167299450055f2cf7750ccd140c0230",
+  "data_root": "/mnt/New_research1/Dataset/TransportationNetworks",
+  "snapshot_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/outputs/stage9d_all",
+  "stage104_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/outputs/stage10_4_full",
+  "stage104_code": "/mnt/New_research1/PathRisk/pathrisk_stage9d/stage10_4",
+  "jobs": [
+    "C__Anaheim__s000__anon_turn",
+    "C__SiouxFalls__s000__od_link",
+    "C__SiouxFalls__s000__anon_turn",
+    "C__SiouxFalls__s000__win32",
+    "C__SiouxFalls__s004__anon_turn"
+  ]
+}

@@ -1,0 +1,16 @@
+noise_role,regime,cases,od_opt,turn_opt,win32_opt,median_od_pp,median_turn_pp,median_win32_pp
+eq_closed,R0_exact,3,3,3,3,0.0,0.0,0.0
+eq_closed,R1_1pct_noUE,3,3,3,3,0.045145,0.019399,0.045145
+eq_closed,R2_1pct_UE,3,3,3,3,0.045145,0.019399,0.045145
+eq_closed,R3_2pct_UE,3,3,3,3,0.089334,0.038799,0.087066
+eq_closed,R4_1pct_OD_UE,3,3,3,3,0.118646,0.036051,0.088049
+win32_closed_open,R0_exact,3,3,3,3,0.056999,0.0,0.0
+win32_closed_open,R1_1pct_noUE,3,3,3,3,0.152323,0.029236,0.01856
+win32_closed_open,R2_1pct_UE,3,3,3,3,0.151509,0.029236,0.01856
+win32_closed_open,R3_2pct_UE,3,3,3,3,0.231901,0.057588,0.037121
+win32_closed_open,R4_1pct_OD_UE,3,3,3,3,0.209248,0.047385,0.022504
+win32_persist_open,R0_exact,3,3,3,3,0.216129,0.142804,0.143719
+win32_persist_open,R1_1pct_noUE,3,3,3,3,0.604672,0.176585,0.247714
+win32_persist_open,R2_1pct_UE,3,3,3,3,0.374308,0.176585,0.245469
+win32_persist_open,R3_2pct_UE,3,3,3,3,0.430984,0.187001,0.260624
+win32_persist_open,R4_1pct_OD_UE,3,3,3,3,0.432832,0.18865,0.249072

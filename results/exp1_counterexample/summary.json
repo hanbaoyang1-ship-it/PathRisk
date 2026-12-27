@@ -1,0 +1,82 @@
+{
+  "task": "P0-3_general_H_counterexample",
+  "elapsed_s": 0.0606,
+  "all_verified": true,
+  "results": [
+    {
+      "H": 2,
+      "nodes": 9,
+      "links": 10,
+      "path_length": 6,
+      "num_paths": 4,
+      "num_windows_1_to_H": 19,
+      "exact_route_cost": "507/80",
+      "exact_route_cost_float": 6.3375,
+      "exact_wardrop_gap": "0",
+      "exact_width_pp": "50/1",
+      "frechet_width_pp": "50/1",
+      "lp_width_pp": 50.0,
+      "all_verified": true
+    },
+    {
+      "H": 3,
+      "nodes": 10,
+      "links": 11,
+      "path_length": 7,
+      "num_paths": 4,
+      "num_windows_1_to_H": 30,
+      "exact_route_cost": "599/80",
+      "exact_route_cost_float": 7.4875,
+      "exact_wardrop_gap": "0",
+      "exact_width_pp": "50/1",
+      "frechet_width_pp": "50/1",
+      "lp_width_pp": 50.0,
+      "all_verified": true
+    },
+    {
+      "H": 5,
+      "nodes": 12,
+      "links": 13,
+      "path_length": 9,
+      "num_paths": 4,
+      "num_windows_1_to_H": 55,
+      "exact_route_cost": "783/80",
+      "exact_route_cost_float": 9.7875,
+      "exact_wardrop_gap": "0",
+      "exact_width_pp": "50/1",
+      "frechet_width_pp": "50/1",
+      "lp_width_pp": 50.0,
+      "all_verified": true
+    },
+    {
+      "H": 8,
+      "nodes": 15,
+      "links": 16,
+      "path_length": 12,
+      "num_paths": 4,
+      "num_windows_1_to_H": 100,
+      "exact_route_cost": "1059/80",
+      "exact_route_cost_float": 13.2375,
+      "exact_wardrop_gap": "0",
+      "exact_width_pp": "50/1",
+      "frechet_width_pp": "50/1",
+      "lp_width_pp": 50.0,
+      "all_verified": true
+    },
+    {
+      "H": 12,
+      "nodes": 19,
+      "links": 20,
+      "path_length": 16,
+      "num_paths": 4,
+      "num_windows_1_to_H": 174,
+      "exact_route_cost": "1427/80",
+      "exact_route_cost_float": 17.8375,
+      "exact_wardrop_gap": "0",
+      "exact_width_pp": "50/1",
+      "frechet_width_pp": "50/1",
+      "lp_width_pp": 50.0,
+      "all_verified": true
+    }
+  ]
+}

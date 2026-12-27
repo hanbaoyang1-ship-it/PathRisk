@@ -1,0 +1,475 @@
+{
+  "version": "10.4.0",
+  "reference_sha256": "5ecc69beab1c1caa8567c28dd56e6a92895e48693b0db87bf5b47a8d7c2e5163",
+  "source_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d",
+  "data_root": "/mnt/New_research1/Dataset/TransportationNetworks",
+  "snapshot_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/outputs/stage9d_all",
+  "lp_time": 90,
+  "path_cap": 1500,
+  "expansion_cap": 50000,
+  "hard_seconds": 900,
+  "tasks": [
+    {
+      "id": "A__SiouxFalls",
+      "group": "A",
+      "network": "SiouxFalls",
+      "keys": [
+        "A__SiouxFalls"
+      ]
+    },
+    {
+      "id": "A__Eastern-Massachusetts",
+      "group": "A",
+      "network": "Eastern-Massachusetts",
+      "keys": [
+        "A__Eastern-Massachusetts"
+      ]
+    },
+    {
+      "id": "A__Anaheim",
+      "group": "A",
+      "network": "Anaheim",
+      "keys": [
+        "A__Anaheim"
+      ]
+    },
+    {
+      "id": "A__Winnipeg",
+      "group": "A",
+      "network": "Winnipeg",
+      "keys": [
+        "A__Winnipeg"
+      ]
+    },
+    {
+      "id": "A__Barcelona",
+      "group": "A",
+      "network": "Barcelona",
+      "keys": [
+        "A__Barcelona"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s000",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 0,
+      "keys": [
+        "B__SiouxFalls__s000"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s002",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 1,
+      "keys": [
+        "B__SiouxFalls__s002"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s003",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 2,
+      "keys": [
+        "B__SiouxFalls__s003"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s007",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 3,
+      "keys": [
+        "B__SiouxFalls__s007"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s013",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 4,
+      "keys": [
+        "B__SiouxFalls__s013"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s014",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 5,
+      "keys": [
+        "B__SiouxFalls__s014"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s016",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 6,
+      "keys": [
+        "B__SiouxFalls__s016"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s018",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 7,
+      "keys": [
+        "B__SiouxFalls__s018"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s020",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 8,
+      "keys": [
+        "B__SiouxFalls__s020"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s021",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 9,
+      "keys": [
+        "B__SiouxFalls__s021"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s022",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 10,
+      "keys": [
+        "B__SiouxFalls__s022"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s023",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 11,
+      "keys": [
+        "B__SiouxFalls__s023"
+      ]
+    },
+    {
+      "id": "B__SiouxFalls__s024",
+      "group": "B",
+      "network": "SiouxFalls",
+      "index": 12,
+      "keys": [
+        "B__SiouxFalls__s024"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s000__od_link",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 0,
+      "keys": [
+        "C__Anaheim__s000__od_link__R2_1pct_UE",
+        "C__Anaheim__s000__od_link__R3_2pct_UE",
+        "C__Anaheim__s000__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s000__anon_turn",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 1,
+      "keys": [
+        "C__Anaheim__s000__anon_turn__R2_1pct_UE",
+        "C__Anaheim__s000__anon_turn__R3_2pct_UE",
+        "C__Anaheim__s000__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s000__win32",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 2,
+      "keys": [
+        "C__Anaheim__s000__win32__R2_1pct_UE",
+        "C__Anaheim__s000__win32__R3_2pct_UE",
+        "C__Anaheim__s000__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s025__od_link",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 3,
+      "keys": [
+        "C__Anaheim__s025__od_link__R2_1pct_UE",
+        "C__Anaheim__s025__od_link__R3_2pct_UE",
+        "C__Anaheim__s025__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s025__anon_turn",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 4,
+      "keys": [
+        "C__Anaheim__s025__anon_turn__R2_1pct_UE",
+        "C__Anaheim__s025__anon_turn__R3_2pct_UE",
+        "C__Anaheim__s025__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s025__win32",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 5,
+      "keys": [
+        "C__Anaheim__s025__win32__R2_1pct_UE",
+        "C__Anaheim__s025__win32__R3_2pct_UE",
+        "C__Anaheim__s025__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s026__od_link",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 6,
+      "keys": [
+        "C__Anaheim__s026__od_link__R2_1pct_UE",
+        "C__Anaheim__s026__od_link__R3_2pct_UE",
+        "C__Anaheim__s026__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s026__anon_turn",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 7,
+      "keys": [
+        "C__Anaheim__s026__anon_turn__R2_1pct_UE",
+        "C__Anaheim__s026__anon_turn__R3_2pct_UE",
+        "C__Anaheim__s026__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Anaheim__s026__win32",
+      "group": "C",
+      "network": "Anaheim",
+      "index": 8,
+      "keys": [
+        "C__Anaheim__s026__win32__R2_1pct_UE",
+        "C__Anaheim__s026__win32__R3_2pct_UE",
+        "C__Anaheim__s026__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s000__od_link",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 9,
+      "keys": [
+        "C__SiouxFalls__s000__od_link__R2_1pct_UE",
+        "C__SiouxFalls__s000__od_link__R3_2pct_UE",
+        "C__SiouxFalls__s000__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s000__anon_turn",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 10,
+      "keys": [
+        "C__SiouxFalls__s000__anon_turn__R2_1pct_UE",
+        "C__SiouxFalls__s000__anon_turn__R3_2pct_UE",
+        "C__SiouxFalls__s000__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s000__win32",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 11,
+      "keys": [
+        "C__SiouxFalls__s000__win32__R2_1pct_UE",
+        "C__SiouxFalls__s000__win32__R3_2pct_UE",
+        "C__SiouxFalls__s000__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s001__od_link",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 12,
+      "keys": [
+        "C__SiouxFalls__s001__od_link__R2_1pct_UE",
+        "C__SiouxFalls__s001__od_link__R3_2pct_UE",
+        "C__SiouxFalls__s001__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s001__anon_turn",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 13,
+      "keys": [
+        "C__SiouxFalls__s001__anon_turn__R2_1pct_UE",
+        "C__SiouxFalls__s001__anon_turn__R3_2pct_UE",
+        "C__SiouxFalls__s001__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s001__win32",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 14,
+      "keys": [
+        "C__SiouxFalls__s001__win32__R2_1pct_UE",
+        "C__SiouxFalls__s001__win32__R3_2pct_UE",
+        "C__SiouxFalls__s001__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s004__od_link",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 15,
+      "keys": [
+        "C__SiouxFalls__s004__od_link__R2_1pct_UE",
+        "C__SiouxFalls__s004__od_link__R3_2pct_UE",
+        "C__SiouxFalls__s004__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s004__anon_turn",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 16,
+      "keys": [
+        "C__SiouxFalls__s004__anon_turn__R2_1pct_UE",
+        "C__SiouxFalls__s004__anon_turn__R3_2pct_UE",
+        "C__SiouxFalls__s004__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__SiouxFalls__s004__win32",
+      "group": "C",
+      "network": "SiouxFalls",
+      "index": 17,
+      "keys": [
+        "C__SiouxFalls__s004__win32__R2_1pct_UE",
+        "C__SiouxFalls__s004__win32__R3_2pct_UE",
+        "C__SiouxFalls__s004__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s000__od_link",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 18,
+      "keys": [
+        "C__Winnipeg__s000__od_link__R2_1pct_UE",
+        "C__Winnipeg__s000__od_link__R3_2pct_UE",
+        "C__Winnipeg__s000__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s000__anon_turn",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 19,
+      "keys": [
+        "C__Winnipeg__s000__anon_turn__R2_1pct_UE",
+        "C__Winnipeg__s000__anon_turn__R3_2pct_UE",
+        "C__Winnipeg__s000__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s000__win32",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 20,
+      "keys": [
+        "C__Winnipeg__s000__win32__R2_1pct_UE",
+        "C__Winnipeg__s000__win32__R3_2pct_UE",
+        "C__Winnipeg__s000__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s007__od_link",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 21,
+      "keys": [
+        "C__Winnipeg__s007__od_link__R2_1pct_UE",
+        "C__Winnipeg__s007__od_link__R3_2pct_UE",
+        "C__Winnipeg__s007__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s007__anon_turn",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 22,
+      "keys": [
+        "C__Winnipeg__s007__anon_turn__R2_1pct_UE",
+        "C__Winnipeg__s007__anon_turn__R3_2pct_UE",
+        "C__Winnipeg__s007__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s007__win32",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 23,
+      "keys": [
+        "C__Winnipeg__s007__win32__R2_1pct_UE",
+        "C__Winnipeg__s007__win32__R3_2pct_UE",
+        "C__Winnipeg__s007__win32__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s010__od_link",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 24,
+      "keys": [
+        "C__Winnipeg__s010__od_link__R2_1pct_UE",
+        "C__Winnipeg__s010__od_link__R3_2pct_UE",
+        "C__Winnipeg__s010__od_link__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s010__anon_turn",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 25,
+      "keys": [
+        "C__Winnipeg__s010__anon_turn__R2_1pct_UE",
+        "C__Winnipeg__s010__anon_turn__R3_2pct_UE",
+        "C__Winnipeg__s010__anon_turn__R4_1pct_OD_UE"
+      ]
+    },
+    {
+      "id": "C__Winnipeg__s010__win32",
+      "group": "C",
+      "network": "Winnipeg",
+      "index": 26,
+      "keys": [
+        "C__Winnipeg__s010__win32__R2_1pct_UE",
+        "C__Winnipeg__s010__win32__R3_2pct_UE",
+        "C__Winnipeg__s010__win32__R4_1pct_OD_UE"
+      ]
+    }
+  ],
+  "code": {
+    "noise_audit.py": "8d9ef54bfc593beab00b1dd2dd7c487c616f6198da9aabf2e4a62d0f2094481d",
+    "legacy_lower.py": "608a9bc05bd1f881be5ac5e0d84349d1ff71dd27e04cb80badeea4330853f259",
+    "geometry.py": "84dbbdeca8e839b0ec81e93d83990ce19c43565a9391f54e05b293e04d24a542",
+    "run_stage10_4.py": "4e6103a51a35f57737a494c6ee1f14f05dd945c1e0036174cc972625a92e708d",
+    "expanded.py": "dad40abcddb0756459cf2c528a73ef5377d944dce680e01c7220d334b0fac22f",
+    "selftest.py": "797f50eed5e2828a9330b731072f8d8acb3704cb745b70e8501792f9fca14c1d"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pairs_verified": 46,
+  "checks": 138,
+  "wall_s": 24.594,
+  "by_threshold": {
+    "0.10pp": {
+      "strict_witness_crossing": 13,
+      "inclusive_witness_crossing": 13,
+      "lp_strict_crossing": 13,
+      "potential_under_flagging_vs_meue": 7,
+      "potential_over_flagging_vs_meue": 6
+    },
+    "0.25pp": {
+      "strict_witness_crossing": 16,
+      "inclusive_witness_crossing": 16,
+      "lp_strict_crossing": 16,
+      "potential_under_flagging_vs_meue": 6,
+      "potential_over_flagging_vs_meue": 10
+    },
+    "0.50pp": {
+      "strict_witness_crossing": 8,
+      "inclusive_witness_crossing": 8,
+      "lp_strict_crossing": 8,
+      "potential_under_flagging_vs_meue": 7,
+      "potential_over_flagging_vs_meue": 1
+    }
+  }
+}

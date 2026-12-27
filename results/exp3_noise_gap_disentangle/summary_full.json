@@ -1,0 +1,57 @@
+{
+  "mode": "full",
+  "base_cells": 27,
+  "total_evaluated_rows": 378,
+  "joint_grid_counts": {
+    "gap=1.0e-04_noise=0.0000": {
+      "not_certified_by_scaled_witness": 15,
+      "certified_open_actual_gap": 12
+    },
+    "gap=1.0e-04_noise=0.0050": {
+      "certified_open_actual_gap": 27
+    },
+    "gap=1.0e-04_noise=0.0100": {
+      "certified_open_actual_gap": 27
+    },
+    "gap=1.0e-04_noise=0.0200": {
+      "certified_open_actual_gap": 27
+    },
+    "gap=1.0e-05_noise=0.0000": {
+      "not_certified_by_scaled_witness": 15,
+      "certified_open_actual_gap": 12
+    },
+    "gap=1.0e-05_noise=0.0050": {
+      "certified_open_actual_gap": 25,
+      "not_certified_by_scaled_witness": 2
+    },
+    "gap=1.0e-05_noise=0.0100": {
+      "certified_open_actual_gap": 25,
+      "not_certified_by_scaled_witness": 2
+    },
+    "gap=1.0e-05_noise=0.0200": {
+      "certified_open_actual_gap": 25,
+      "not_certified_by_scaled_witness": 2
+    },
+    "gap=1.0e-06_noise=0.0000": {
+      "not_certified_by_scaled_witness": 15,
+      "certified_open_actual_gap": 12
+    },
+    "gap=1.0e-06_noise=0.0050": {
+      "certified_open_actual_gap": 23,
+      "not_certified_by_scaled_witness": 4
+    },
+    "gap=1.0e-06_noise=0.0100": {
+      "certified_open_actual_gap": 23,
+      "not_certified_by_scaled_witness": 4
+    },
+    "gap=1.0e-06_noise=0.0200": {
+      "certified_open_actual_gap": 23,
+      "not_certified_by_scaled_witness": 4
+    }
+  },
+  "sensor_only_fixed_x_counts": {
+    "not_certified_by_scaled_witness": 36,
+    "certified_open_actual_gap": 18
+  },
+  "wall_s": 308.571
+}

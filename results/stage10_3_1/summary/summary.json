@@ -1,0 +1,70 @@
+{
+  "planned": 133,
+  "recorded": 133,
+  "by_group": {
+    "A": {
+      "planned": 4,
+      "recorded": 4,
+      "statuses": {
+        "pass": 4
+      },
+      "classifications": {
+        "n/a": 1,
+        "certified_open": 3
+      }
+    },
+    "B": {
+      "planned": 3,
+      "recorded": 3,
+      "statuses": {
+        "completed": 3
+      },
+      "classifications": {
+        "certified_closed": 2,
+        "certified_open": 1
+      }
+    },
+    "C": {
+      "planned": 12,
+      "recorded": 12,
+      "statuses": {
+        "completed": 12
+      },
+      "classifications": {
+        "certified_open": 9,
+        "certified_closed": 3
+      }
+    },
+    "D": {
+      "planned": 104,
+      "recorded": 104,
+      "statuses": {
+        "completed": 104
+      },
+      "classifications": {
+        "certified_closed": 104
+      }
+    },
+    "E": {
+      "planned": 10,
+      "recorded": 10,
+      "statuses": {
+        "pass": 10
+      },
+      "classifications": {
+        "n/a": 10
+      }
+    }
+  },
+  "unified150": {
+    "certified_open": 46,
+    "certified_closed": 104
+  },
+  "nested_certificate_checks": 15,
+  "nested_certificate_violations": [],
+  "nested_lp_warnings": [],
+  "unresolved": 0,
+  "failures": 0,
+  "lp_unresolved": 0,
+  "prep_gap_pass": true
+}

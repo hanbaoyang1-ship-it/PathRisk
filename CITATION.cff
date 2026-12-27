@@ -1,17 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this software or certificate ledger in your research, please cite it as below."
-title: "PathRisk: Certifying Path-Level Co-Exposure Ambiguity Under Aggregate and Anonymous Traffic Observations"
+message: "If you use PathRisk or its benchmark certificates, please cite this software and the associated manuscript."
+title: "PathRisk: Quantifying Pairwise Route Co-Exposure Ambiguity in Urban Road Networks Under Aggregate and Anonymous Traffic Counts"
+type: software
+version: "1.1.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/hanbaoyang1-ship-it/PathRisk"
 authors:
   - family-names: "Han"
     given-names: "Baoyang"
-version: "1.0.0"
-date-released: "2026-12-23"
-license: "MIT"
-repository-code: "https://github.com/hanbaoyang1-ship-it/PathRisk"
+    affiliation: "Sichuan University, Chengdu 610065, China"
+    email: "2022151620239@scu.edu.cn"
 keywords:
+  - pairwise route co-exposure
+  - urban road network resilience
   - traffic network observability
   - route-flow non-uniqueness
-  - co-exposure risk
   - partial identification
-  - exact certification
-  - user equilibrium
+  - privacy-preserving ITS sensing
+  - microscopic traffic simulation

@@ -1,0 +1,53 @@
+{
+  "planned_tasks": 185,
+  "recorded_tasks": 185,
+  "method_status_counts": [
+    {
+      "method": "cg",
+      "status": "optimal",
+      "count": 50
+    },
+    {
+      "method": "cg",
+      "status": "phase1_unresolved",
+      "count": 4
+    },
+    {
+      "method": "cg",
+      "status": "time_budget",
+      "count": 4
+    },
+    {
+      "method": "cg",
+      "status": "unresolved",
+      "count": 2
+    },
+    {
+      "method": "explicit",
+      "status": "matrix_nnz_cap",
+      "count": 8
+    },
+    {
+      "method": "explicit",
+      "status": "optimal",
+      "count": 40
+    },
+    {
+      "method": "explicit",
+      "status": "path_count_cap_precheck",
+      "count": 12
+    },
+    {
+      "method": "meue",
+      "status": "link_residual_pass",
+      "count": 5
+    },
+    {
+      "method": "pathrisk",
+      "status": "optimal",
+      "count": 60
+    }
+  ],
+  "paired_endpoint_disagreements": 0,
+  "point_records": 56
+}

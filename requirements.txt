@@ -1,5 +1,6 @@
-numpy>=1.24.0
-scipy>=1.11.0
+# Core Python dependencies for PathRisk (tested on Python 3.10)
+# For full InTAS microscopic simulation (Exp 7a / Exp 8a), also install Eclipse SUMO 1.12.0.
+numpy>=1.26.0,<3.0.0
+scipy==1.15.3
 highspy==1.11.0
-pandas>=2.0.0
 matplotlib>=3.7.0

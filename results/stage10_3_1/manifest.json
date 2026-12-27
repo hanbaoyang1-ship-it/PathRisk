@@ -1,0 +1,2100 @@
+{
+  "contract": {
+    "version": "10.3.1",
+    "threshold": [
+      "1",
+      "100000"
+    ],
+    "gap_limit": 1e-05,
+    "python": "3.10.21",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "code": {
+      "engine.py": "24b2062e99d2b5a03877f3cadf278f7f81dd2b45391d57e617f87c934bb9ba51",
+      "fixed_core.py": "6fcbe761aa6b559e9193cc433131146ab65b5a93e60c6c6ff7189b1cdfcac7cc",
+      "lower.py": "d1dd478f77e2f30891c87007b9cd98fdc7708c3df5f61bd982514b4f939734b0",
+      "reference.json": "3a606ce17df253094b598173e6149709d9d779b81b2e2ad8177bb08cf12d4726",
+      "run_stage10_3.py": "c01a48a7fac4180c2837e84c5e3c3c1d2854276132be69f70a3f43c7d3f95dba",
+      "toy_tests.py": "6aec4c2bb5b952b7c289e5f63042872cc75da62cc15f9465601efedd27c62e65"
+    },
+    "data_root": "/mnt/New_research1/Dataset/TransportationNetworks",
+    "snapshot_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/outputs/stage9d_all",
+    "lp_time": 180.0,
+    "witness_time": 30.0,
+    "hard_seconds": 900.0,
+    "prep_hard_seconds": 2400.0,
+    "workers": 1,
+    "tasks": [
+      {
+        "group": "A",
+        "index": 0,
+        "id": "A01__exact_counterexample"
+      },
+      {
+        "group": "A",
+        "index": 1,
+        "id": "A02__od_link"
+      },
+      {
+        "group": "A",
+        "index": 2,
+        "id": "A03__anon_turn"
+      },
+      {
+        "group": "A",
+        "index": 3,
+        "id": "A04__all_windows_1_to_5"
+      },
+      {
+        "group": "E",
+        "index": 0,
+        "id": "E01__fixed_q_cap"
+      },
+      {
+        "group": "E",
+        "index": 1,
+        "id": "E02__variable_q_cap"
+      },
+      {
+        "group": "E",
+        "index": 2,
+        "id": "E03__fractional_cap"
+      },
+      {
+        "group": "E",
+        "index": 3,
+        "id": "E04__invalid_cap_input"
+      },
+      {
+        "group": "E",
+        "index": 4,
+        "id": "E05__window_exact_dual_gt100"
+      },
+      {
+        "group": "E",
+        "index": 5,
+        "id": "E06__turn_exact_dual_gt100"
+      },
+      {
+        "group": "E",
+        "index": 6,
+        "id": "E07__window_timeout_cap"
+      },
+      {
+        "group": "E",
+        "index": 7,
+        "id": "E08__turn_timeout_cap"
+      },
+      {
+        "group": "E",
+        "index": 8,
+        "id": "E09__explicit_interval_and_censor"
+      },
+      {
+        "group": "E",
+        "index": 9,
+        "id": "E10__variable_od_real_lp"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s009",
+        "a": 128,
+        "b": 223,
+        "patterns": [
+          [
+            116,
+            120,
+            128
+          ],
+          [
+            116,
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68
+          ],
+          [
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68,
+            76,
+            88
+          ],
+          [
+            128,
+            230,
+            244
+          ],
+          [
+            225,
+            223,
+            73,
+            68
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            225,
+            223,
+            73
+          ],
+          [
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            225
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            130,
+            127,
+            128
+          ],
+          [
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            130,
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            120,
+            128,
+            225
+          ],
+          [
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            223,
+            73,
+            68,
+            74,
+            84
+          ],
+          [
+            225,
+            223,
+            219
+          ],
+          [
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            128,
+            135,
+            132,
+            136,
+            142
+          ],
+          [
+            223,
+            73,
+            43
+          ],
+          [
+            70,
+            116,
+            120,
+            128
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            74
+          ],
+          [
+            127,
+            128,
+            230
+          ],
+          [
+            96,
+            130,
+            127,
+            128
+          ],
+          [
+            120,
+            128,
+            135,
+            131,
+            97
+          ],
+          [
+            134,
+            225,
+            223
+          ],
+          [
+            223,
+            73,
+            68,
+            74
+          ]
+        ],
+        "old_d1_sha256": "4be33b39a056c5d7085061bcb69c615cb8a1bdfe9f0e57886379797bf8edc8fb",
+        "old_by_k": {
+          "0": {
+            "kept": 32,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 0.0
+          },
+          "10": {
+            "kept": 15,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 7.840950111415168e-16
+          },
+          "50": {
+            "kept": 11,
+            "upper": [
+              "1061933079850",
+              "17603024241647"
+            ],
+            "lp_width_pp": 0.06032674075046174
+          }
+        },
+        "group": "B",
+        "k": 0,
+        "id": "B__Eastern-Massachusetts__s009__k0"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s009",
+        "a": 128,
+        "b": 223,
+        "patterns": [
+          [
+            116,
+            120,
+            128
+          ],
+          [
+            116,
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68
+          ],
+          [
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68,
+            76,
+            88
+          ],
+          [
+            128,
+            230,
+            244
+          ],
+          [
+            225,
+            223,
+            73,
+            68
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            225,
+            223,
+            73
+          ],
+          [
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            225
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            130,
+            127,
+            128
+          ],
+          [
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            130,
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            120,
+            128,
+            225
+          ],
+          [
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            223,
+            73,
+            68,
+            74,
+            84
+          ],
+          [
+            225,
+            223,
+            219
+          ],
+          [
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            128,
+            135,
+            132,
+            136,
+            142
+          ],
+          [
+            223,
+            73,
+            43
+          ],
+          [
+            70,
+            116,
+            120,
+            128
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            74
+          ],
+          [
+            127,
+            128,
+            230
+          ],
+          [
+            96,
+            130,
+            127,
+            128
+          ],
+          [
+            120,
+            128,
+            135,
+            131,
+            97
+          ],
+          [
+            134,
+            225,
+            223
+          ],
+          [
+            223,
+            73,
+            68,
+            74
+          ]
+        ],
+        "old_d1_sha256": "4be33b39a056c5d7085061bcb69c615cb8a1bdfe9f0e57886379797bf8edc8fb",
+        "old_by_k": {
+          "0": {
+            "kept": 32,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 0.0
+          },
+          "10": {
+            "kept": 15,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 7.840950111415168e-16
+          },
+          "50": {
+            "kept": 11,
+            "upper": [
+              "1061933079850",
+              "17603024241647"
+            ],
+            "lp_width_pp": 0.06032674075046174
+          }
+        },
+        "group": "B",
+        "k": 10,
+        "id": "B__Eastern-Massachusetts__s009__k10"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s009",
+        "a": 128,
+        "b": 223,
+        "patterns": [
+          [
+            116,
+            120,
+            128
+          ],
+          [
+            116,
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68
+          ],
+          [
+            120,
+            128,
+            230,
+            244
+          ],
+          [
+            223,
+            73,
+            68,
+            76,
+            88
+          ],
+          [
+            128,
+            230,
+            244
+          ],
+          [
+            225,
+            223,
+            73,
+            68
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            225,
+            223,
+            73
+          ],
+          [
+            223,
+            73,
+            68,
+            76
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            120,
+            128,
+            230
+          ],
+          [
+            116,
+            120,
+            128,
+            225
+          ],
+          [
+            120,
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            130,
+            127,
+            128
+          ],
+          [
+            128,
+            230,
+            244,
+            247
+          ],
+          [
+            130,
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            120,
+            128,
+            225
+          ],
+          [
+            128,
+            230,
+            244,
+            248
+          ],
+          [
+            223,
+            73,
+            68,
+            74,
+            84
+          ],
+          [
+            225,
+            223,
+            219
+          ],
+          [
+            127,
+            128,
+            230,
+            244
+          ],
+          [
+            128,
+            135,
+            132,
+            136,
+            142
+          ],
+          [
+            223,
+            73,
+            43
+          ],
+          [
+            70,
+            116,
+            120,
+            128
+          ],
+          [
+            225,
+            223,
+            73,
+            68,
+            74
+          ],
+          [
+            127,
+            128,
+            230
+          ],
+          [
+            96,
+            130,
+            127,
+            128
+          ],
+          [
+            120,
+            128,
+            135,
+            131,
+            97
+          ],
+          [
+            134,
+            225,
+            223
+          ],
+          [
+            223,
+            73,
+            68,
+            74
+          ]
+        ],
+        "old_d1_sha256": "4be33b39a056c5d7085061bcb69c615cb8a1bdfe9f0e57886379797bf8edc8fb",
+        "old_by_k": {
+          "0": {
+            "kept": 32,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 0.0
+          },
+          "10": {
+            "kept": 15,
+            "upper": [
+              "3",
+              "704120969665880000000000"
+            ],
+            "lp_width_pp": 7.840950111415168e-16
+          },
+          "50": {
+            "kept": 11,
+            "upper": [
+              "1061933079850",
+              "17603024241647"
+            ],
+            "lp_width_pp": 0.06032674075046174
+          }
+        },
+        "group": "B",
+        "k": 50,
+        "id": "B__Eastern-Massachusetts__s009__k50"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h001",
+        "cohort": "active_cotrav",
+        "a": 2355,
+        "b": 2638,
+        "ref_od_cert_pp": 0.4285936712404904,
+        "ref_turn_cert_pp": 0.0,
+        "ref_win32_cert_pp": 0.0,
+        "old_lower_od_pp": 0.42895800179473165,
+        "group": "C",
+        "mode": "od_link",
+        "id": "C__Winnipeg__h001__od_link"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h001",
+        "cohort": "active_cotrav",
+        "a": 2355,
+        "b": 2638,
+        "ref_od_cert_pp": 0.4285936712404904,
+        "ref_turn_cert_pp": 0.0,
+        "ref_win32_cert_pp": 0.0,
+        "old_lower_od_pp": 0.42895800179473165,
+        "group": "C",
+        "mode": "anon_turn",
+        "id": "C__Winnipeg__h001__anon_turn"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h001",
+        "cohort": "active_cotrav",
+        "a": 2355,
+        "b": 2638,
+        "ref_od_cert_pp": 0.4285936712404904,
+        "ref_turn_cert_pp": 0.0,
+        "ref_win32_cert_pp": 0.0,
+        "old_lower_od_pp": 0.42895800179473165,
+        "group": "C",
+        "mode": "win16",
+        "id": "C__Winnipeg__h001__win16"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h001",
+        "cohort": "active_cotrav",
+        "a": 2355,
+        "b": 2638,
+        "ref_od_cert_pp": 0.4285936712404904,
+        "ref_turn_cert_pp": 0.0,
+        "ref_win32_cert_pp": 0.0,
+        "old_lower_od_pp": 0.42895800179473165,
+        "group": "C",
+        "mode": "win32",
+        "id": "C__Winnipeg__h001__win32"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h004",
+        "cohort": "active_cotrav",
+        "a": 1367,
+        "b": 1897,
+        "ref_od_cert_pp": 0.0092628328830567,
+        "ref_turn_cert_pp": 0.0092628328830567,
+        "ref_win32_cert_pp": 0.0092628328830567,
+        "old_lower_od_pp": 0.009262826944324067,
+        "group": "C",
+        "mode": "od_link",
+        "id": "C__Winnipeg__h004__od_link"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h004",
+        "cohort": "active_cotrav",
+        "a": 1367,
+        "b": 1897,
+        "ref_od_cert_pp": 0.0092628328830567,
+        "ref_turn_cert_pp": 0.0092628328830567,
+        "ref_win32_cert_pp": 0.0092628328830567,
+        "old_lower_od_pp": 0.009262826944324067,
+        "group": "C",
+        "mode": "anon_turn",
+        "id": "C__Winnipeg__h004__anon_turn"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h004",
+        "cohort": "active_cotrav",
+        "a": 1367,
+        "b": 1897,
+        "ref_od_cert_pp": 0.0092628328830567,
+        "ref_turn_cert_pp": 0.0092628328830567,
+        "ref_win32_cert_pp": 0.0092628328830567,
+        "old_lower_od_pp": 0.009262826944324067,
+        "group": "C",
+        "mode": "win16",
+        "id": "C__Winnipeg__h004__win16"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h004",
+        "cohort": "active_cotrav",
+        "a": 1367,
+        "b": 1897,
+        "ref_od_cert_pp": 0.0092628328830567,
+        "ref_turn_cert_pp": 0.0092628328830567,
+        "ref_win32_cert_pp": 0.0092628328830567,
+        "old_lower_od_pp": 0.009262826944324067,
+        "group": "C",
+        "mode": "win32",
+        "id": "C__Winnipeg__h004__win32"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h005",
+        "cohort": "active_cotrav",
+        "a": 1296,
+        "b": 2732,
+        "ref_od_cert_pp": 0.0617522192203782,
+        "ref_turn_cert_pp": 0.0617522192203782,
+        "ref_win32_cert_pp": 0.0617522192203782,
+        "old_lower_od_pp": 0.06197199259561845,
+        "group": "C",
+        "mode": "od_link",
+        "id": "C__Winnipeg__h005__od_link"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h005",
+        "cohort": "active_cotrav",
+        "a": 1296,
+        "b": 2732,
+        "ref_od_cert_pp": 0.0617522192203782,
+        "ref_turn_cert_pp": 0.0617522192203782,
+        "ref_win32_cert_pp": 0.0617522192203782,
+        "old_lower_od_pp": 0.06197199259561845,
+        "group": "C",
+        "mode": "anon_turn",
+        "id": "C__Winnipeg__h005__anon_turn"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h005",
+        "cohort": "active_cotrav",
+        "a": 1296,
+        "b": 2732,
+        "ref_od_cert_pp": 0.0617522192203782,
+        "ref_turn_cert_pp": 0.0617522192203782,
+        "ref_win32_cert_pp": 0.0617522192203782,
+        "old_lower_od_pp": 0.06197199259561845,
+        "group": "C",
+        "mode": "win16",
+        "id": "C__Winnipeg__h005__win16"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "h005",
+        "cohort": "active_cotrav",
+        "a": 1296,
+        "b": 2732,
+        "ref_od_cert_pp": 0.0617522192203782,
+        "ref_turn_cert_pp": 0.0617522192203782,
+        "ref_win32_cert_pp": 0.0617522192203782,
+        "old_lower_od_pp": 0.06197199259561845,
+        "group": "C",
+        "mode": "win32",
+        "id": "C__Winnipeg__h005__win32"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s000",
+        "stratum": "eq_hop_1_2",
+        "a": 10,
+        "b": 33,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s000"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s002",
+        "stratum": "eq_hop_1_2",
+        "a": 9,
+        "b": 14,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s002"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s003",
+        "stratum": "eq_hop_1_2",
+        "a": 17,
+        "b": 26,
+        "old_s9b2_upper_pp": 6.051296533387376e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s003"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s007",
+        "stratum": "eq_hop_1_2",
+        "a": 2,
+        "b": 9,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s007"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s013",
+        "stratum": "eq_hop_3_5",
+        "a": 15,
+        "b": 60,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s013"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s014",
+        "stratum": "eq_hop_3_5",
+        "a": 1,
+        "b": 29,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s014"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s016",
+        "stratum": "eq_hop_3_5",
+        "a": 3,
+        "b": 60,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s016"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s018",
+        "stratum": "eq_hop_3_5",
+        "a": 15,
+        "b": 62,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s018"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s020",
+        "stratum": "eq_hop_3_5",
+        "a": 4,
+        "b": 50,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s020"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s021",
+        "stratum": "eq_hop_3_5",
+        "a": 13,
+        "b": 59,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s021"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s022",
+        "stratum": "eq_hop_3_5",
+        "a": 16,
+        "b": 40,
+        "old_s9b2_upper_pp": 5.5011786667157955e-09,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s022"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s023",
+        "stratum": "eq_hop_3_5",
+        "a": 11,
+        "b": 70,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s023"
+      },
+      {
+        "network": "SiouxFalls",
+        "pair_id": "s024",
+        "stratum": "eq_hop_3_5",
+        "a": 3,
+        "b": 55,
+        "old_s9b2_upper_pp": 1.1002357333431591e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__SiouxFalls__s024"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s000",
+        "stratum": "eq_hop_1_2",
+        "a": 131,
+        "b": 137,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s000"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s001",
+        "stratum": "eq_hop_1_2",
+        "a": 120,
+        "b": 136,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s001"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s002",
+        "stratum": "eq_hop_1_2",
+        "a": 169,
+        "b": 212,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s002"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s005",
+        "stratum": "eq_hop_1_2",
+        "a": 20,
+        "b": 42,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s005"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s006",
+        "stratum": "eq_hop_1_2",
+        "a": 55,
+        "b": 75,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s006"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s008",
+        "stratum": "eq_hop_1_2",
+        "a": 230,
+        "b": 248,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s008"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s011",
+        "stratum": "eq_hop_3_5",
+        "a": 34,
+        "b": 38,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s011"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s012",
+        "stratum": "eq_hop_3_5",
+        "a": 137,
+        "b": 189,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s012"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s014",
+        "stratum": "eq_hop_3_5",
+        "a": 121,
+        "b": 143,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s014"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s015",
+        "stratum": "eq_hop_3_5",
+        "a": 75,
+        "b": 121,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s015"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s016",
+        "stratum": "eq_hop_3_5",
+        "a": 133,
+        "b": 181,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s016"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s017",
+        "stratum": "eq_hop_3_5",
+        "a": 36,
+        "b": 42,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s017"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s018",
+        "stratum": "eq_hop_3_5",
+        "a": 30,
+        "b": 215,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s018"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s019",
+        "stratum": "eq_hop_3_5",
+        "a": 7,
+        "b": 59,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s019"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s020",
+        "stratum": "eq_hop_6_plus",
+        "a": 75,
+        "b": 243,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s020"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s021",
+        "stratum": "eq_hop_6_plus",
+        "a": 51,
+        "b": 119,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s021"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s022",
+        "stratum": "eq_hop_6_plus",
+        "a": 7,
+        "b": 208,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s022"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s023",
+        "stratum": "eq_hop_6_plus",
+        "a": 54,
+        "b": 242,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s023"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s024",
+        "stratum": "eq_hop_6_plus",
+        "a": 47,
+        "b": 153,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s024"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s025",
+        "stratum": "eq_hop_6_plus",
+        "a": 21,
+        "b": 137,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s025"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s026",
+        "stratum": "eq_hop_6_plus",
+        "a": 69,
+        "b": 189,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s026"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s027",
+        "stratum": "eq_hop_6_plus",
+        "a": 3,
+        "b": 208,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s027"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s028",
+        "stratum": "eq_hop_6_plus",
+        "a": 84,
+        "b": 182,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s028"
+      },
+      {
+        "network": "Eastern-Massachusetts",
+        "pair_id": "s029",
+        "stratum": "eq_hop_6_plus",
+        "a": 46,
+        "b": 200,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Eastern-Massachusetts__s029"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s000",
+        "stratum": "eq_hop_1_2",
+        "a": 115,
+        "b": 219,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s000"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s001",
+        "stratum": "eq_hop_1_2",
+        "a": 140,
+        "b": 443,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s001"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s002",
+        "stratum": "eq_hop_1_2",
+        "a": 175,
+        "b": 492,
+        "old_s9b2_upper_pp": 1.0289338777468897e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s002"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s003",
+        "stratum": "eq_hop_1_2",
+        "a": 298,
+        "b": 643,
+        "old_s9b2_upper_pp": 5.196116082621794e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s003"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s004",
+        "stratum": "eq_hop_1_2",
+        "a": 888,
+        "b": 897,
+        "old_s9b2_upper_pp": 5.144669388734448e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s004"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s005",
+        "stratum": "eq_hop_1_2",
+        "a": 203,
+        "b": 560,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s005"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s006",
+        "stratum": "eq_hop_1_2",
+        "a": 104,
+        "b": 281,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s006"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s007",
+        "stratum": "eq_hop_1_2",
+        "a": 291,
+        "b": 296,
+        "old_s9b2_upper_pp": 5.659136327607894e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s007"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s008",
+        "stratum": "eq_hop_1_2",
+        "a": 186,
+        "b": 863,
+        "old_s9b2_upper_pp": 5.659136327607894e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s008"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s009",
+        "stratum": "eq_hop_1_2",
+        "a": 306,
+        "b": 779,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s009"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s010",
+        "stratum": "eq_hop_3_5",
+        "a": 146,
+        "b": 543,
+        "old_s9b2_upper_pp": 5.144669388734448e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s010"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s011",
+        "stratum": "eq_hop_3_5",
+        "a": 222,
+        "b": 409,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s011"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s012",
+        "stratum": "eq_hop_3_5",
+        "a": 229,
+        "b": 509,
+        "old_s9b2_upper_pp": 5.659136327607894e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s012"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s013",
+        "stratum": "eq_hop_3_5",
+        "a": 222,
+        "b": 356,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s013"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s014",
+        "stratum": "eq_hop_3_5",
+        "a": 129,
+        "b": 287,
+        "old_s9b2_upper_pp": 1.0289338777468897e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s014"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s015",
+        "stratum": "eq_hop_3_5",
+        "a": 749,
+        "b": 774,
+        "old_s9b2_upper_pp": 5.659136327607894e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s015"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s016",
+        "stratum": "eq_hop_3_5",
+        "a": 152,
+        "b": 523,
+        "old_s9b2_upper_pp": 5.659136327607894e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s016"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s017",
+        "stratum": "eq_hop_3_5",
+        "a": 158,
+        "b": 500,
+        "old_s9b2_upper_pp": 1.0289338777468898e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s017"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s018",
+        "stratum": "eq_hop_3_5",
+        "a": 414,
+        "b": 579,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s018"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s019",
+        "stratum": "eq_hop_3_5",
+        "a": 327,
+        "b": 843,
+        "old_s9b2_upper_pp": 5.144669388734449e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s019"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s020",
+        "stratum": "eq_hop_6_plus",
+        "a": 556,
+        "b": 706,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s020"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s021",
+        "stratum": "eq_hop_6_plus",
+        "a": 149,
+        "b": 542,
+        "old_s9b2_upper_pp": 5.196116082621794e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s021"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s022",
+        "stratum": "eq_hop_6_plus",
+        "a": 138,
+        "b": 237,
+        "old_s9b2_upper_pp": 5.144669388734449e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s022"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s023",
+        "stratum": "eq_hop_6_plus",
+        "a": 251,
+        "b": 268,
+        "old_s9b2_upper_pp": 5.144669388734449e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s023"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s024",
+        "stratum": "eq_hop_6_plus",
+        "a": 285,
+        "b": 296,
+        "old_s9b2_upper_pp": 1.0289338777468898e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s024"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s027",
+        "stratum": "eq_hop_6_plus",
+        "a": 119,
+        "b": 360,
+        "old_s9b2_upper_pp": 5.144669388734449e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s027"
+      },
+      {
+        "network": "Anaheim",
+        "pair_id": "s029",
+        "stratum": "eq_hop_6_plus",
+        "a": 289,
+        "b": 911,
+        "old_s9b2_upper_pp": 5.144669388734449e-09,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Anaheim__s029"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s000",
+        "stratum": "eq_hop_1_2",
+        "a": 788,
+        "b": 826,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s000"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s001",
+        "stratum": "eq_hop_1_2",
+        "a": 1052,
+        "b": 1071,
+        "old_s9b2_upper_pp": 3.753870407639726e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s001"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s002",
+        "stratum": "eq_hop_1_2",
+        "a": 2030,
+        "b": 2050,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s002"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s003",
+        "stratum": "eq_hop_1_2",
+        "a": 201,
+        "b": 2030,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s003"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s004",
+        "stratum": "eq_hop_1_2",
+        "a": 1375,
+        "b": 1392,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s004"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s005",
+        "stratum": "eq_hop_1_2",
+        "a": 295,
+        "b": 304,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s005"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s006",
+        "stratum": "eq_hop_1_2",
+        "a": 2458,
+        "b": 2462,
+        "old_s9b2_upper_pp": 1.8769352038198632e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s006"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s008",
+        "stratum": "eq_hop_1_2",
+        "a": 2409,
+        "b": 2482,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s008"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s009",
+        "stratum": "eq_hop_1_2",
+        "a": 761,
+        "b": 1059,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s009"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s013",
+        "stratum": "eq_hop_3_5",
+        "a": 1028,
+        "b": 1057,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s013"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s014",
+        "stratum": "eq_hop_3_5",
+        "a": 267,
+        "b": 2017,
+        "old_s9b2_upper_pp": 1.8769352038198632e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s014"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s015",
+        "stratum": "eq_hop_3_5",
+        "a": 267,
+        "b": 2020,
+        "old_s9b2_upper_pp": 1.8769352038198632e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s015"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s016",
+        "stratum": "eq_hop_3_5",
+        "a": 1028,
+        "b": 1059,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s016"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s017",
+        "stratum": "eq_hop_3_5",
+        "a": 1011,
+        "b": 1023,
+        "old_s9b2_upper_pp": 1.876935203819863e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s017"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s018",
+        "stratum": "eq_hop_3_5",
+        "a": 1172,
+        "b": 1189,
+        "old_s9b2_upper_pp": 2.0646287242018493e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s018"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s022",
+        "stratum": "eq_hop_6_plus",
+        "a": 1344,
+        "b": 1795,
+        "old_s9b2_upper_pp": 3.7538704076397264e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s022"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s025",
+        "stratum": "eq_hop_6_plus",
+        "a": 4,
+        "b": 1011,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s025"
+      },
+      {
+        "network": "Winnipeg",
+        "pair_id": "s029",
+        "stratum": "eq_hop_6_plus",
+        "a": 2120,
+        "b": 2352,
+        "old_s9b2_upper_pp": 1.876935203819863e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Winnipeg__s029"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s000",
+        "stratum": "eq_hop_1_2",
+        "a": 1929,
+        "b": 2002,
+        "old_s9b2_upper_pp": 2.287007235488822e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s000"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s001",
+        "stratum": "eq_hop_1_2",
+        "a": 1419,
+        "b": 2113,
+        "old_s9b2_upper_pp": 2.2870072354888217e-07,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s001"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s002",
+        "stratum": "eq_hop_1_2",
+        "a": 1320,
+        "b": 1549,
+        "old_s9b2_upper_pp": 3.7637409942938725e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s002"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s003",
+        "stratum": "eq_hop_1_2",
+        "a": 430,
+        "b": 2060,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s003"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s004",
+        "stratum": "eq_hop_1_2",
+        "a": 528,
+        "b": 538,
+        "old_s9b2_upper_pp": 2.287007235488822e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s004"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s007",
+        "stratum": "eq_hop_1_2",
+        "a": 1097,
+        "b": 1121,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s007"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s008",
+        "stratum": "eq_hop_1_2",
+        "a": 2063,
+        "b": 2516,
+        "old_s9b2_upper_pp": 2.287007235488822e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s008"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s009",
+        "stratum": "eq_hop_1_2",
+        "a": 2363,
+        "b": 2381,
+        "old_s9b2_upper_pp": 1.0267490450830862e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s009"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s010",
+        "stratum": "eq_hop_3_5",
+        "a": 695,
+        "b": 1770,
+        "old_s9b2_upper_pp": 8.859654377649741e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s010"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s011",
+        "stratum": "eq_hop_3_5",
+        "a": 990,
+        "b": 1181,
+        "old_s9b2_upper_pp": 4.1873222241504014e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s011"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s012",
+        "stratum": "eq_hop_3_5",
+        "a": 243,
+        "b": 674,
+        "old_s9b2_upper_pp": 2.287007235488822e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s012"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s013",
+        "stratum": "eq_hop_3_5",
+        "a": 1948,
+        "b": 2022,
+        "old_s9b2_upper_pp": 7.34068866932491e-11,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s013"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s014",
+        "stratum": "eq_hop_3_5",
+        "a": 2177,
+        "b": 2487,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s014"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s015",
+        "stratum": "eq_hop_3_5",
+        "a": 715,
+        "b": 1986,
+        "old_s9b2_upper_pp": 1.2578539795188518e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s015"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s016",
+        "stratum": "eq_hop_3_5",
+        "a": 828,
+        "b": 1023,
+        "old_s9b2_upper_pp": 9.355115854767745e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s016"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s017",
+        "stratum": "eq_hop_3_5",
+        "a": 351,
+        "b": 1332,
+        "old_s9b2_upper_pp": 1.2578539795188518e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s017"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s019",
+        "stratum": "eq_hop_3_5",
+        "a": 398,
+        "b": 1357,
+        "old_s9b2_upper_pp": 0.0,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s019"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s020",
+        "stratum": "eq_hop_6_plus",
+        "a": 491,
+        "b": 1692,
+        "old_s9b2_upper_pp": 6.0514931023777915e-12,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s020"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s021",
+        "stratum": "eq_hop_6_plus",
+        "a": 590,
+        "b": 2347,
+        "old_s9b2_upper_pp": 1.2578539795188518e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s021"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s022",
+        "stratum": "eq_hop_6_plus",
+        "a": 986,
+        "b": 2452,
+        "old_s9b2_upper_pp": 7.512087371080418e-08,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s022"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s023",
+        "stratum": "eq_hop_6_plus",
+        "a": 633,
+        "b": 1130,
+        "old_s9b2_upper_pp": 2.0171643674592636e-12,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s023"
+      },
+      {
+        "network": "Barcelona",
+        "pair_id": "s026",
+        "stratum": "eq_hop_6_plus",
+        "a": 1514,
+        "b": 1974,
+        "old_s9b2_upper_pp": 1.2578539795188518e-06,
+        "group": "D",
+        "mode": "od_link",
+        "id": "D__Barcelona__s026"
+      }
+    ]
+  },
+  "identity": "39252f2314d586de10b14f3ccc30ce5b15ce32535c691041715855a9c10c1aa0"
+}

@@ -1,0 +1,73 @@
+{
+  "mode": "full",
+  "seed": 42,
+  "sim_wall_s": 1449.19,
+  "extract_wall_s": 4.26,
+  "depart_window_s": [
+    25200.0,
+    28800.0
+  ],
+  "arrival_cutoff_s": 29700.0,
+  "parse_stats": {
+    "total_completed_all": 17074,
+    "skipped_outside_window": 3210,
+    "skipped_short_lt2": 1864,
+    "cyclic_passenger_in_window": 1305,
+    "skipped_non_passenger": 135,
+    "kept_simple_passenger": 10560
+  },
+  "net_total_raw_edges": 7942,
+  "active_raw_edges": 6355,
+  "contracted_nodes": 2730,
+  "contracted_edges": 6085,
+  "active_turns": 8241,
+  "median_raw_edges_per_trip": 72,
+  "median_contracted_edges_per_trip": 66,
+  "max_link_flow": 1331,
+  "links_ge_100_trips": 1974,
+  "links_ge_300_trips": 883,
+  "node_level_od": {
+    "active_origins": 1304,
+    "active_od_pairs": 3812,
+    "trips_in_od_ge2": 7310,
+    "pct_trips_in_od_ge2": 69.22
+  },
+  "taz_grid_diagnostics": [
+    {
+      "grid_m": 500,
+      "active_origins": 188,
+      "active_od_pairs": 2823,
+      "same_zone_trips": 160,
+      "trips_in_od_ge2": 8711,
+      "pct_trips_in_od_ge2": 82.49,
+      "max_od_trips": 120
+    },
+    {
+      "grid_m": 1000,
+      "active_origins": 63,
+      "active_od_pairs": 1536,
+      "same_zone_trips": 362,
+      "trips_in_od_ge2": 9939,
+      "pct_trips_in_od_ge2": 94.12,
+      "max_od_trips": 137
+    },
+    {
+      "grid_m": 1500,
+      "active_origins": 36,
+      "active_od_pairs": 855,
+      "same_zone_trips": 394,
+      "trips_in_od_ge2": 10387,
+      "pct_trips_in_od_ge2": 98.36,
+      "max_od_trips": 208
+    },
+    {
+      "grid_m": 2000,
+      "active_origins": 22,
+      "active_od_pairs": 405,
+      "same_zone_trips": 525,
+      "trips_in_od_ge2": 10533,
+      "pct_trips_in_od_ge2": 99.74,
+      "max_od_trips": 140
+    }
+  ]
+}

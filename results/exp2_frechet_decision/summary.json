@@ -1,0 +1,26 @@
+{
+  "frechet_150": {
+    "count": 150,
+    "median_frechet_width_pp": 1.24643862,
+    "median_pathrisk_upper_pp": 0.0,
+    "median_tightening_pct": 100.0
+  },
+  "point_estimators_46": {
+    "count": 46,
+    "median_width_trips": 212.945,
+    "max_width_trips": 2701.53,
+    "meue_median_worst_abs_pp": 0.1336151825720404,
+    "midpoint_median_worst_abs_pp": 0.09712669988393316,
+    "meue_median_rel_over_est_pct": 48.237365651813505,
+    "meue_median_rel_over_hi_pct": 33.57669504354406
+  },
+  "decision_case_450": {
+    "records": 450,
+    "endpoints_resolved_pairs": 46,
+    "illustrative_threshold_disagreements_on_open": {
+      "meue_below_but_worst_exceeds_0.10pp": 7,
+      "meue_below_but_worst_exceeds_0.50pp": 7,
+      "meue_below_but_worst_exceeds_0.25pp": 6
+    }
+  }
+}

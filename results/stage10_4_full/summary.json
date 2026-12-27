@@ -1,0 +1,22 @@
+{
+  "planned_records": 99,
+  "planned_jobs": 45,
+  "recorded": 99,
+  "execution": {
+    "completed": 99
+  },
+  "by_group": {
+    "A": {
+      "complete_possible_shortest_support": 5
+    },
+    "B": {
+      "certified_closed_full_simple": 13
+    },
+    "C": {
+      "certified_open_actual_gap": 67,
+      "unresolved_strict_noise": 4,
+      "old_witness_actual_gap_failed": 10
+    }
+  },
+  "scope": "frozen cohort; no extrapolation to other cells"
+}

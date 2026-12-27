@@ -1,0 +1,460 @@
+{
+  "version": "10.5",
+  "code": {
+    "certificate.py": "4a144d3a7a71ce4ff4c76b738e914b7d7758d355de455181a594979521cc904f",
+    "selftest.py": "0ad81373454059dd6317fd6622455acd2778ef848039f49105bab91353127247",
+    "run_stage10_5.py": "e18232a849fce590372662417429eef7089442717d4caccf6736dec85d2ab24e"
+  },
+  "reference": "c045c9b89e4be2b9f1230406fea4eb0736dd27ad2ce576ddc79d707364e0b4f9",
+  "source_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d",
+  "stage104_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/stage10_4",
+  "data_root": "/mnt/New_research1/Dataset/TransportationNetworks",
+  "snapshot_root": "/mnt/New_research1/PathRisk/pathrisk_stage9d/outputs/stage9d_all",
+  "column_cap": 350000,
+  "lp_time": 90,
+  "hard_seconds": 900,
+  "tasks": [
+    {
+      "network": "Anaheim",
+      "pair_id": "s025",
+      "a": 259,
+      "b": 878,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Anaheim__s025/result.json",
+      "id": "Anaheim__s025__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "9",
+        "1124147560184750000000000"
+      ]
+    },
+    {
+      "network": "Anaheim",
+      "pair_id": "s025",
+      "a": 259,
+      "b": 878,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Anaheim__s025/result.json",
+      "id": "Anaheim__s025__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "9",
+        "1124147560184750000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s005",
+      "a": 991,
+      "b": 1071,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s005/result.json",
+      "id": "Barcelona__s005__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "1",
+        "247872710853890000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s005",
+      "a": 991,
+      "b": 1071,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s005/result.json",
+      "id": "Barcelona__s005__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "247872710853890000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "a": 2007,
+      "b": 2029,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s006/result.json",
+      "id": "Barcelona__s006__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "3",
+        "991490843415560000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s006",
+      "a": 2007,
+      "b": 2029,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Barcelona__s006/result.json",
+      "id": "Barcelona__s006__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s024",
+      "a": 1155,
+      "b": 1727,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s024/result.json",
+      "id": "Barcelona__s024__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "123936355426945000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s027",
+      "a": 1155,
+      "b": 1545,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s027/result.json",
+      "id": "Barcelona__s027__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "595887860053313009090909",
+        "24787271085389000000000000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s028",
+      "a": 1591,
+      "b": 1824,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s028/result.json",
+      "id": "Barcelona__s028__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "13",
+        "1982981686831120000000000"
+      ]
+    },
+    {
+      "network": "Barcelona",
+      "pair_id": "s028",
+      "a": 1591,
+      "b": 1824,
+      "stratum": "eq_hop_6_plus",
+      "source": "task_d1_markov_privacy/Barcelona__s028/result.json",
+      "id": "Barcelona__s028__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "41166687661601011",
+        "1982981686831120000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s004",
+      "a": 126,
+      "b": 142,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s004/result.json",
+      "id": "Eastern-Massachusetts__s004__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "70412096966588000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s007",
+      "a": 156,
+      "b": 200,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s007/result.json",
+      "id": "Eastern-Massachusetts__s007__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "704120969665880000000000"
+      ]
+    },
+    {
+      "network": "Eastern-Massachusetts",
+      "pair_id": "s009",
+      "a": 128,
+      "b": 223,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Eastern-Massachusetts__s009/result.json",
+      "id": "Eastern-Massachusetts__s009__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10
+      ],
+      "old_upper": [
+        "3",
+        "704120969665880000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s001",
+      "a": 14,
+      "b": 27,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s001/result.json",
+      "id": "SiouxFalls__s001__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "483989127168000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s004",
+      "a": 22,
+      "b": 47,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s004/result.json",
+      "id": "SiouxFalls__s004__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "7",
+        "1548765206937600000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s006",
+      "a": 18,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s006/result.json",
+      "id": "SiouxFalls__s006__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s009",
+      "a": 38,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s009/result.json",
+      "id": "SiouxFalls__s009__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "31",
+        "3871913017344000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s009",
+      "a": 38,
+      "b": 59,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s009/result.json",
+      "id": "SiouxFalls__s009__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s010",
+      "a": 13,
+      "b": 38,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s010/result.json",
+      "id": "SiouxFalls__s010__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s019",
+      "a": 11,
+      "b": 73,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s019/result.json",
+      "id": "SiouxFalls__s019__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s025",
+      "a": 1,
+      "b": 27,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/SiouxFalls__s025/result.json",
+      "id": "SiouxFalls__s025__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "1",
+        "1935956508672000000000000"
+      ]
+    },
+    {
+      "network": "SiouxFalls",
+      "pair_id": "s027",
+      "a": 12,
+      "b": 27,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/SiouxFalls__s027/result.json",
+      "id": "SiouxFalls__s027__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "6985496800852837333333333",
+        "645318836224000000000000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "a": 2455,
+      "b": 2570,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Winnipeg__s007/result.json",
+      "id": "Winnipeg__s007__ANON_TURN",
+      "mode": "ANON_TURN",
+      "ks": [],
+      "old_upper": [
+        "3",
+        "43469766656000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s007",
+      "a": 2455,
+      "b": 2570,
+      "stratum": "eq_hop_1_2",
+      "source": "task_d1_markov_privacy/Winnipeg__s007/result.json",
+      "id": "Winnipeg__s007__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "9",
+        "695516266496000000000000"
+      ]
+    },
+    {
+      "network": "Winnipeg",
+      "pair_id": "s011",
+      "a": 1613,
+      "b": 1636,
+      "stratum": "eq_hop_3_5",
+      "source": "task_d1_markov_privacy/Winnipeg__s011/result.json",
+      "id": "Winnipeg__s011__WIN32",
+      "mode": "WIN32",
+      "ks": [
+        0,
+        10,
+        50
+      ],
+      "old_upper": [
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

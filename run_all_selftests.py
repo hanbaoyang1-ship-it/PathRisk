@@ -65,20 +65,24 @@ def check_contracts() -> None:
 def run_selftests() -> int:
     print("\n=== 2. Running Synthetic Self-Tests ===")
     has_highspy = importlib.util.find_spec("highspy") is not None
+    has_resource = importlib.util.find_spec("resource") is not None
     suite = [
-        ("Stage 9D", [sys.executable, "selftest_stage9d.py"], False),
-        ("Stage 9E", [sys.executable, "stage9e_certified_lower.py", "--selftest"], False),
-        ("Stage 10", [sys.executable, "stage10/selftest.py"], False),
-        ("Stage 10.1", [sys.executable, "stage10_1/selftest.py"], True),
-        ("Stage 10.2", [sys.executable, "stage10_2/selftest.py"], True),
-        ("Stage 10.3.1", [sys.executable, "stage10_3/run_stage10_3.py", "--selftest"], False),
-        ("Stage 10.4", [sys.executable, "stage10_4/run_stage10_4.py", "--selftest"], False),
-        ("Stage 10.5", [sys.executable, "stage10_5/run_stage10_5.py", "--selftest"], False),
+        ("Stage 9D", [sys.executable, "selftest_stage9d.py"], False, True),
+        ("Stage 9E", [sys.executable, "stage9e_certified_lower.py", "--selftest"], False, True),
+        ("Stage 10", [sys.executable, "stage10/selftest.py"], False, False),
+        ("Stage 10.1", [sys.executable, "stage10_1/selftest.py"], True, False),
+        ("Stage 10.2", [sys.executable, "stage10_2/selftest.py"], True, False),
+        ("Stage 10.3.1", [sys.executable, "stage10_3/run_stage10_3.py", "--selftest"], False, False),
+        ("Stage 10.4", [sys.executable, "stage10_4/run_stage10_4.py", "--selftest"], False, False),
+        ("Stage 10.5", [sys.executable, "stage10_5/run_stage10_5.py", "--selftest"], False, False),
     ]
     failed = 0
-    for name, cmd, needs_highspy in suite:
+    for name, cmd, needs_highspy, needs_resource in suite:
         if needs_highspy and not has_highspy:
             print(f"  [{name:12s}] SKIP (install highspy==1.11.0 to run)")
+            continue
+        if needs_resource and not has_resource:
+            print(f"  [{name:12s}] SKIP (POSIX 'resource' module required; runs on Linux/WSL)")
             continue
         proc = subprocess.run(cmd, cwd=CODE, capture_output=True, text=True)
         status = "PASS" if proc.returncode == 0 else "FAIL"

@@ -1,0 +1,6 @@
+H,nodes,links,path_length,num_paths,num_windows_1_to_H,exact_route_cost,exact_route_cost_float,exact_wardrop_gap,exact_width_pp,frechet_width_pp,lp_width_pp,all_verified
+2,9,10,6,4,19,507/80,6.3375,0,50/1,50/1,50.0,True
+3,10,11,7,4,30,599/80,7.4875,0,50/1,50/1,50.0,True
+5,12,13,9,4,55,783/80,9.7875,0,50/1,50/1,50.0,True
+8,15,16,12,4,100,1059/80,13.2375,0,50/1,50/1,50.0,True
+12,19,20,16,4,174,1427/80,17.8375,0,50/1,50/1,50.0,True

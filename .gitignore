@@ -1,25 +1,31 @@
-# Python caches
+# Python & caches
 __pycache__/
 *.py[cod]
 *$py.class
-*.egg-info/
 .pytest_cache/
-
-# Virtual environments
+.mypy_cache/
 .venv/
 venv/
 env/
-
-# Large local datasets and generated outputs (use GitHub Releases for frozen archives)
-data/
-TransportationNetworks/
-TransportationNetworks.zip
-outputs/
-code/outputs/
-*.npz
 
 # OS & editor files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Third-party raw datasets (download separately per REPRODUCE.md)
+data/
+TransportationNetworks/
+InTAS/
+InTAS-master/
+
+# Large simulation/solver caches & local archives (distributed via GitHub Releases)
+*.xml
+*.npz
+*.json.gz
+*.tar.gz
+*.zip
+*.log
+logs/
+*smoke*

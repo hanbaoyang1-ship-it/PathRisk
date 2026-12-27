@@ -1,0 +1,136 @@
+{
+  "paired_summary": [
+    {
+      "baseline": "cg",
+      "network": "SiouxFalls",
+      "shared_optimal": "12/12",
+      "median_ratio": 2.2148,
+      "min_ratio": 1.7127,
+      "max_ratio": 3.9625,
+      "pathrisk_faster_count": 12,
+      "baseline_faster_count": 0,
+      "max_endpoint_diff_pp": "1.069e-14"
+    },
+    {
+      "baseline": "cg",
+      "network": "Eastern-Massachusetts",
+      "shared_optimal": "12/12",
+      "median_ratio": 2.8156,
+      "min_ratio": 0.8263,
+      "max_ratio": 4.8181,
+      "pathrisk_faster_count": 10,
+      "baseline_faster_count": 2,
+      "max_endpoint_diff_pp": "5.412e-15"
+    },
+    {
+      "baseline": "cg",
+      "network": "Anaheim",
+      "shared_optimal": "12/12",
+      "median_ratio": 3.1043,
+      "min_ratio": 1.4765,
+      "max_ratio": 4.393,
+      "pathrisk_faster_count": 12,
+      "baseline_faster_count": 0,
+      "max_endpoint_diff_pp": "5.329e-15"
+    },
+    {
+      "baseline": "cg",
+      "network": "Winnipeg",
+      "shared_optimal": "12/12",
+      "median_ratio": 4.8443,
+      "min_ratio": 0.5276,
+      "max_ratio": 10.3853,
+      "pathrisk_faster_count": 10,
+      "baseline_faster_count": 2,
+      "max_endpoint_diff_pp": "7.716e-15"
+    },
+    {
+      "baseline": "cg",
+      "network": "Barcelona",
+      "shared_optimal": "6/12",
+      "median_ratio": 32.4108,
+      "min_ratio": 0.3837,
+      "max_ratio": 54.1495,
+      "pathrisk_faster_count": 4,
+      "baseline_faster_count": 2,
+      "max_endpoint_diff_pp": "4.549e-14"
+    },
+    {
+      "baseline": "cg",
+      "network": "ALL_SHARED",
+      "shared_optimal": "54/60",
+      "median_ratio": 3.0705,
+      "min_ratio": 0.3837,
+      "max_ratio": 54.1495,
+      "pathrisk_faster_count": 48,
+      "baseline_faster_count": 6,
+      "max_endpoint_diff_pp": "4.549e-14"
+    },
+    {
+      "baseline": "explicit",
+      "network": "SiouxFalls",
+      "shared_optimal": "12/12",
+      "median_ratio": 1.2596,
+      "min_ratio": 0.8947,
+      "max_ratio": 1.5182,
+      "pathrisk_faster_count": 10,
+      "baseline_faster_count": 2,
+      "max_endpoint_diff_pp": "9.118e-15"
+    },
+    {
+      "baseline": "explicit",
+      "network": "Eastern-Massachusetts",
+      "shared_optimal": "12/12",
+      "median_ratio": 1.592,
+      "min_ratio": 1.0049,
+      "max_ratio": 1.7837,
+      "pathrisk_faster_count": 12,
+      "baseline_faster_count": 0,
+      "max_endpoint_diff_pp": "5.163e-15"
+    },
+    {
+      "baseline": "explicit",
+      "network": "Anaheim",
+      "shared_optimal": "12/12",
+      "median_ratio": 2.7341,
+      "min_ratio": 0.7911,
+      "max_ratio": 3.5973,
+      "pathrisk_faster_count": 8,
+      "baseline_faster_count": 4,
+      "max_endpoint_diff_pp": "7.327e-15"
+    },
+    {
+      "baseline": "explicit",
+      "network": "Winnipeg",
+      "shared_optimal": "9/12",
+      "median_ratio": 38.7021,
+      "min_ratio": 9.6988,
+      "max_ratio": 90.867,
+      "pathrisk_faster_count": 9,
+      "baseline_faster_count": 0,
+      "max_endpoint_diff_pp": "1.449e-14"
+    },
+    {
+      "baseline": "explicit",
+      "network": "Barcelona",
+      "shared_optimal": "0/12",
+      "median_ratio": "",
+      "min_ratio": "",
+      "max_ratio": "",
+      "pathrisk_faster_count": 0,
+      "baseline_faster_count": 0,
+      "max_endpoint_diff_pp": ""
+    },
+    {
+      "baseline": "explicit",
+      "network": "ALL_SHARED",
+      "shared_optimal": "45/60",
+      "median_ratio": 1.6547,
+      "min_ratio": 0.7911,
+      "max_ratio": 90.867,
+      "pathrisk_faster_count": 39,
+      "baseline_faster_count": 6,
+      "max_endpoint_diff_pp": "1.449e-14"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "period": "evening_peak_1630_1730",
+  "mode": "full",
+  "seed": 42,
+  "selected_route_files": [
+    "routes/BusRoutes.flow.xml",
+    "routes/InTAS_016.rou.xml",
+    "routes/InTAS_017.rou.xml",
+    "routes/InTAS_018.rou.xml",
+    "routes/InTAS_019.rou.xml"
+  ],
+  "route_shards_scanned": [
+    {
+      "file": "routes/BusRoutes.flow.xml",
+      "n_vehicles": 0,
+      "n_flows": 172,
+      "min_depart_s": 900.0,
+      "max_depart_s": 86400.0,
+      "selected": true
+    },
+    {
+      "file": "routes/InTAS_016.rou.xml",
+      "n_vehicles": 7099,
+      "n_flows": 0,
+      "min_depart_s": 56422.0,
+      "max_depart_s": 58521.0,
+      "selected": true
+    },
+    {
+      "file": "routes/InTAS_017.rou.xml",
+      "n_vehicles": 8163,
+      "n_flows": 0,
+      "min_depart_s": 58521.0,
+      "max_depart_s": 60947.0,
+      "selected": true
+    },
+    {
+      "file": "routes/InTAS_018.rou.xml",
+      "n_vehicles": 8992,
+      "n_flows": 0,
+      "min_depart_s": 60948.0,
+      "max_depart_s": 63818.0,
+      "selected": true
+    },
+    {
+      "file": "routes/InTAS_019.rou.xml",
+      "n_vehicles": 7723,
+      "n_flows": 0,
+      "min_depart_s": 63818.0,
+      "max_depart_s": 66603.0,
+      "selected": true
+    }
+  ],
+  "sim_window_s": [
+    58800,
+    63900
+  ],
+  "depart_window_s": [
+    59400.0,
+    63000.0
+  ],
+  "arrival_cutoff_s": 63900.0,
+  "sim_wall_s": 1299.05,
+  "extract_wall_s": 2.36,
+  "parse_stats": {
+    "total_completed_all": 13711,
+    "skipped_outside_window": 2693,
+    "skipped_non_passenger": 127,
+    "cyclic_passenger_in_window": 1279,
+    "kept_simple_passenger": 9609,
+    "skipped_short_lt2": 3
+  },
+  "cyclic_pct_of_multi_edge_in_window": 11.75,
+  "net_total_raw_edges": 7942,
+  "active_raw_edges": 6591,
+  "contracted_nodes": 2764,
+  "contracted_edges": 6340,
+  "active_turns": 8976,
+  "median_raw_edges_per_trip": 74,
+  "median_contracted_edges_per_trip": 68,
+  "max_link_flow": 1279,
+  "links_ge_100_trips": 1968,
+  "links_ge_200_trips": 1246,
+  "links_ge_300_trips": 783,
+  "node_level_od": {
+    "active_origins": 1282,
+    "active_od_pairs": 3657,
+    "trips_in_od_ge2": 6505,
+    "pct_trips_in_od_ge2": 67.7
+  },
+  "taz_grid_diagnostics": [
+    {
+      "grid_m": 500,
+      "active_origins": 184,
+      "active_od_pairs": 2757,
+      "same_zone_trips": 122,
+      "trips_in_od_ge2": 7788,
+      "pct_trips_in_od_ge2": 81.05,
+      "max_od_trips": 108
+    },
+    {
+      "grid_m": 1000,
+      "active_origins": 63,
+      "active_od_pairs": 1538,
+      "same_zone_trips": 318,
+      "trips_in_od_ge2": 8953,
+      "pct_trips_in_od_ge2": 93.17,
+      "max_od_trips": 149
+    },
+    {
+      "grid_m": 1500,
+      "active_origins": 36,
+      "active_od_pairs": 841,
+      "same_zone_trips": 349,
+      "trips_in_od_ge2": 9447,
+      "pct_trips_in_od_ge2": 98.31,
+      "max_od_trips": 186
+    },
+    {
+      "grid_m": 2000,
+      "active_origins": 22,
+      "active_od_pairs": 406,
+      "same_zone_trips": 488,
+      "trips_in_od_ge2": 9581,
+      "pct_trips_in_od_ge2": 99.71,
+      "max_od_trips": 154
+    }
+  ]
+}

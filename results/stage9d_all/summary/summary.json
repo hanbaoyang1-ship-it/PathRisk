@@ -1,0 +1,37 @@
+{
+  "version": "9D.1",
+  "tasks": [
+    "markov_privacy",
+    "noise_ue",
+    "neareq_clean",
+    "bundle_fair"
+  ],
+  "task_d1": {
+    "open_pairs": 46,
+    "od_opt": 46,
+    "witness_ok": 46,
+    "turn_closed": 8,
+    "win32_k0_opt": 46,
+    "win32_k0_closed": 17,
+    "win32_k10_closed": 17,
+    "win32_k50_closed": 16,
+    "strictly_interior_r_mk": 46
+  },
+  "task_d2": {
+    "cases": 9,
+    "evaluations": 45,
+    "timeouts": 0
+  },
+  "task_d3": {
+    "cases": 8,
+    "od_opt": 8,
+    "witness_ok": 8,
+    "win32_opt": 8,
+    "turn_closed": 1,
+    "win32_closed": 1
+  },
+  "task_d4": {
+    "cases": 5,
+    "od_opt": 5
+  }
+}
